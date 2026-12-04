@@ -60,47 +60,62 @@ shape = SubResource("BoxShape3D_d2obq")
 [node name="Fairy" parent="." unique_id=154773000 instance=ExtResource("1_m30i6")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
 
+[node name="Mochi" parent="." unique_id=1459268316 instance=ExtResource("16_pvuiw")]
+transform = Transform3D(0.7958834, 0, 0.6054499, 0, 1, 0, -0.6054499, 0, 0.7958834, -2.8497992, 0.5170262, 10.074142)
+
 [node name="Flower_3_Group" parent="." unique_id=2120818090 instance=ExtResource("2_2vcl1")]
-transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -2.8428245, 0.45988047, 0)
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -6.8308434, 0.45988047, -3.9448261)
+
+[node name="Flower_3_Group2" parent="." unique_id=221115315 instance=ExtResource("2_2vcl1")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 12.453531, 0.4724145, 20.063917)
 
 [node name="Flower_2_Group" parent="." unique_id=1788496734 instance=ExtResource("3_gc0xh")]
-transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 2.1381297, 0.45309997, 12.5340805)
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 1.8099704, 0.45309997, 17.259914)
 
 [node name="TwistedTree_5" parent="." unique_id=2106047266 instance=ExtResource("4_qb2l5")]
-transform = Transform3D(2.01, 0, 0, 0, 2.01, 0, 0, 0, 2.01, 6.946757, 0.7939137, -7.4572353)
+transform = Transform3D(2.01, 0, 0, 0, 2.01, 0, 0, 0, 2.01, 6.879481, 0.7939137, -15.299952)
+
+[node name="TwistedTree_6" parent="." unique_id=1058598588 instance=ExtResource("4_qb2l5")]
+transform = Transform3D(2.01, 0, 0, 0, 2.01, 0, 0, 0, 2.01, -7.521494, 0.7956009, 23.853258)
 
 [node name="Rock_Medium_4" parent="." unique_id=47781550 instance=ExtResource("5_i01nk")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.83031166, 0.50206184, -7.8926015)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.6617355, 0.50206184, -16.695333)
 
 [node name="CherryBlossom_1" parent="." unique_id=330951424 instance=ExtResource("6_sdfy2")]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -7.6941233, 0.85527563, 2.808062)
 
+[node name="CherryBlossom_2" parent="." unique_id=708065768 instance=ExtResource("6_sdfy2")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 42.563606, 1.0506649, 12.495304)
+
 [node name="Fern_1" parent="." unique_id=1940204321 instance=ExtResource("7_ago6t")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.633057, 0.51941144, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.0234785, 0.51940954, -3.472805)
 
 [node name="Flower_1_Group" parent="." unique_id=1807067463 instance=ExtResource("8_yajlf")]
 transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -4.9185443, 0.45395792, 9.428965)
 
 [node name="Flower_4_Group" parent="." unique_id=992318372 instance=ExtResource("9_j2q2a")]
-transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 3.6187296, 0.52050805, 6.037633)
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 5.4099255, 0.52050805, 10.652398)
 
 [node name="Mushroom_RedCap" parent="." unique_id=1182785913 instance=ExtResource("10_rje30")]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 2.5580535, 0.51610017, -3.101154)
 
+[node name="Mushroom_RedCap2" parent="." unique_id=1520623972 instance=ExtResource("10_rje30")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 20.988863, 0.5065466, 18.77997)
+
 [node name="Birch_5" parent="." unique_id=435450618 instance=ExtResource("11_mnshv")]
-transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 18.060905, 1.0045214, -0.10815334)
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 25.301538, 1.0045214, 0.41954327)
+
+[node name="Birch_6" parent="." unique_id=2133149770 instance=ExtResource("11_mnshv")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -28.031944, 1.0045214, 3.3511248)
 
 [node name="Plant_7_Big" parent="." unique_id=101467280 instance=ExtResource("12_mlbg8")]
-transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 9.248334, 0.3951664, 5.6274595)
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 12.5335865, 0.39516592, 4.9833527)
 
 [node name="Plant_4" parent="." unique_id=1145820862 instance=ExtResource("13_55p0u")]
-transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 12.222225, 0.49315047, 9.479724)
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 11.890494, 0.49314857, 12.9723015)
 
 [node name="Plant_2_Big" parent="." unique_id=1608661430 instance=ExtResource("14_vmh25")]
-transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 15.304714, 0.46732688, 5.8464575)
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 19.427586, 0.4673288, 8.55865)
 
 [node name="Plant_3" parent="." unique_id=739228769 instance=ExtResource("15_wr2o1")]
 transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -15.52682, 0.31080914, 3.354704)
-
-[node name="Mochi" parent="." unique_id=1459268316 instance=ExtResource("16_pvuiw")]
-transform = Transform3D(0.7958834, 0, 0.6054499, 0, 1, 0, -0.6054499, 0, 0.7958834, -2.8497992, 0.5170262, 10.074142)
