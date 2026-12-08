@@ -1,16 +1,21 @@
 [gd_scene format=3 uid="uid://7ts1jwetdqw0"]
 
+[ext_resource type="Script" uid="uid://b48i7yk8d434x" path="res://npc_dialogue.gd" id="1_ef852"]
 [ext_resource type="PackedScene" uid="uid://dv13yypetmb7x" path="res://Forest_Spirits_Pack_v1.0/Forest_Spirits_Pack_v1.0/Models/GLB/Meshy_AI_Happy_Shroom_biped_Animation_Idle_11_withSkin.glb" id="1_jca74"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_tjcv3"]
 radius = 0.38427734
 height = 1.0155029
 
+[sub_resource type="SphereShape3D" id="SphereShape3D_tjcv3"]
+radius = 2.0
+
 [node name="Mochi" type="CharacterBody3D" unique_id=1459268316]
+script = ExtResource("1_ef852")
 
 [node name="Mushroom Body" parent="." unique_id=660295314 instance=ExtResource("1_jca74")]
 
-[node name="Skeleton3D" parent="Mushroom Body/Armature" parent_id_path=PackedInt32Array(660295314, 1555605475) index="0" unique_id=1719799689]
+[node name="Skeleton3D" parent="Mushroom Body/Armature" parent_id_path=PackedInt32Array(660295314, 127134487) index="0" unique_id=1021284917]
 bones/0/position = Vector3(0.2258426, 11.7943325, 3.9264255)
 bones/0/rotation = Quaternion(0.049052827, -0.12286583, 0.03200385, 0.99069345)
 bones/1/rotation = Quaternion(0.846629, 0.2245143, -0.47825065, 0.0639443)
@@ -37,11 +42,16 @@ bones/21/rotation = Quaternion(0.13929719, -0.0018976226, -0.014334882, 0.990145
 bones/22/rotation = Quaternion(-0.13621347, 1.5319354e-05, 0.004942067, 0.9906673)
 bones/23/rotation = Quaternion(0.5726116, 9.833824e-06, -0.020795817, 0.8195631)
 
-[node name="AnimationPlayer" parent="Mushroom Body" index="1" unique_id=1160846942]
+[node name="AnimationPlayer" parent="Mushroom Body" index="1" unique_id=775761793]
 autoplay = &"Armature|Idle_11|baselayer"
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=2008232835]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.018849313, 0.52153206, 0.058920518)
 shape = SubResource("CapsuleShape3D_tjcv3")
+
+[node name="TalkZone" type="Area3D" parent="." unique_id=753199422]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="TalkZone" unique_id=1284708784]
+shape = SubResource("SphereShape3D_tjcv3")
 
 [editable path="Mushroom Body"]
