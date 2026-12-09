@@ -83,6 +83,7 @@ outline_size = 15
 script = ExtResource("3_noypi")
 
 [node name="PanelContainer" type="PanelContainer" parent="DialogueUI" unique_id=144153527]
+visible = false
 anchors_preset = 12
 anchor_top = 1.0
 anchor_right = 1.0
