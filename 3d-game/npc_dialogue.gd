@@ -8,10 +8,20 @@ var task_completed: bool = false
 var player_ref: Node = null
 
 @onready var talk_zone: Area3D = $TalkZone
+@onready var interact_prompt: Label3D = get_node_or_null("InteractPrompt")
 
 func _ready() -> void:
 	talk_zone.body_entered.connect(_on_body_entered)
 	talk_zone.body_exited.connect(_on_body_exited)
+	if interact_prompt != null:
+		interact_prompt.hide()
+
+func _process(_delta: float) -> void:
+	if interact_prompt == null:
+		return
+	var ui := get_node_or_null(dialogue_ui_path)
+	var dialogue_open: bool = ui != null and ui.is_open
+	interact_prompt.visible = player_in_range and not dialogue_open
 
 func _on_body_entered(body: Node3D) -> void:
 	if body.is_in_group("player"):

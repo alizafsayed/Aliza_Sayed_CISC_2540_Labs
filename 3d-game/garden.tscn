@@ -8,6 +8,8 @@
 [ext_resource type="ArrayMesh" uid="uid://nu1s167q88ta" path="res://pinkflowers.tres" id="4_6m3kv"]
 [ext_resource type="PackedScene" uid="uid://dyhhq4odu1mcw" path="res://Stylized Nature MegaKit[Pro]/FBX/TwistedTree_5.fbx" id="4_qb2l5"]
 [ext_resource type="PackedScene" uid="uid://lkj8r452khqf" path="res://Stylized Nature MegaKit[Pro]/FBX/Rock_Medium_4.fbx" id="5_i01nk"]
+[ext_resource type="FontFile" uid="uid://bt62mjfpgqcou" path="res://enchanted font.otf" id="5_tjqnd"]
+[ext_resource type="FontFile" uid="uid://bvn5x0t8xmf5j" path="res://immortal font.ttf" id="6_btg6s"]
 [ext_resource type="PackedScene" uid="uid://dw2shr5kf8awn" path="res://Stylized Nature MegaKit[Pro]/FBX (Unity)/CherryBlossom_1.fbx" id="6_sdfy2"]
 [ext_resource type="PackedScene" uid="uid://defli4hph7o83" path="res://Stylized Nature MegaKit[Pro]/FBX (Unity)/Fern_1.fbx" id="7_ago6t"]
 [ext_resource type="PackedScene" uid="uid://cnkfsixslosd4" path="res://Stylized Nature MegaKit[Pro]/FBX (Unity)/Flower_1_Group.fbx" id="8_yajlf"]
@@ -64,20 +66,28 @@ shape = SubResource("BoxShape3D_d2obq")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
 
 [node name="Mochi" parent="." unique_id=1459268316 instance=ExtResource("16_pvuiw")]
-transform = Transform3D(0.7958834, 0, 0.6054499, 0, 1, 0, -0.6054499, 0, 0.7958834, -2.8497992, 0.5170262, 10.074142)
+transform = Transform3D(0.8834206, 0, 0.46858102, 0, 1, 0, -0.46858102, 0, 0.8834206, -5.1627626, 0.5170263, -2.243064)
 dialogue_data = ExtResource("3_x23w0")
 dialogue_ui_path = NodePath("../DialogueUI")
+
+[node name="InteractPrompt" type="Label3D" parent="Mochi" unique_id=1206645917]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
+visible = false
+billboard = 1
+text = "Press E to Talk"
+font = ExtResource("5_tjqnd")
+font_size = 54
+outline_size = 15
 
 [node name="DialogueUI" type="CanvasLayer" parent="." unique_id=1575767897]
 script = ExtResource("3_noypi")
 
 [node name="PanelContainer" type="PanelContainer" parent="DialogueUI" unique_id=144153527]
-visible = false
 anchors_preset = 12
 anchor_top = 1.0
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_top = -160.0
+offset_top = -290.0
 grow_horizontal = 2
 grow_vertical = 0
 
@@ -93,14 +103,21 @@ layout_mode = 2
 
 [node name="NameLabel" type="Label" parent="DialogueUI/PanelContainer/MarginContainer/VBoxContainer" unique_id=1181996907]
 layout_mode = 2
+theme_override_fonts/font = ExtResource("6_btg6s")
+theme_override_font_sizes/font_size = 65
 
 [node name="TextLabel" type="Label" parent="DialogueUI/PanelContainer/MarginContainer/VBoxContainer" unique_id=1435569734]
 custom_minimum_size = Vector2(10, 0)
 layout_mode = 2
+size_flags_vertical = 6
+theme_override_fonts/font = ExtResource("6_btg6s")
+theme_override_font_sizes/font_size = 50
 autowrap_mode = 2
 
 [node name="PromptLabel" type="Label" parent="DialogueUI/PanelContainer/MarginContainer/VBoxContainer" unique_id=1705517167]
 layout_mode = 2
+theme_override_fonts/font = ExtResource("6_btg6s")
+theme_override_font_sizes/font_size = 40
 text = "Press E to continue"
 
 [node name="Flower_3_Group" parent="." unique_id=2120818090 instance=ExtResource("2_2vcl1")]
