@@ -90,3 +90,13 @@ func _update_animation(direction: Vector3, is_sprinting: bool) -> void:
 
 	if anim_player.current_animation != target_anim:
 		anim_player.play(target_anim, 0.2)
+		
+var inventory: Array[String] = []
+
+func add_item(item_name: String) -> void:
+	if not inventory.has(item_name):
+		inventory.append(item_name)
+		print("Picked up: ", item_name)
+
+func has_item(item_name: String) -> bool:
+	return inventory.has(item_name)
