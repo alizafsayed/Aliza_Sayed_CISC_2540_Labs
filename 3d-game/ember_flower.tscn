@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://cjo4g8ifvht7e" path="res://collectible.gd" id="1_y7po6"]
 [ext_resource type="PackedScene" uid="uid://n43xgr2ioqv0" path="res://HandPaintedPlantPackA/PlantA.fbx" id="2_w8avh"]
 [ext_resource type="Texture2D" uid="uid://dt7mmxuesjo7n" path="res://HandPaintedPlantPackA/Flower.png" id="3_w8avh"]
+[ext_resource type="Shader" uid="uid://cw42nba4vyaog" path="res://ember_flower.gdshader" id="4_pxov0"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_tjcv3"]
 transparency = 2
@@ -12,25 +13,23 @@ albedo_texture = ExtResource("3_w8avh")
 emission = Color(1, 0.33333334, 0.06666667, 1)
 emission_energy_multiplier = 1.5
 
-[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_d2obq"]
-radius = 3.711914
-height = 7.423828
+[sub_resource type="SphereShape3D" id="SphereShape3D_pxov0"]
+radius = 0.3
 
 [sub_resource type="SphereMesh" id="SphereMesh_tjcv3"]
-radius = 0.85
-height = 1.7
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_d2obq"]
-transparency = 1
-blend_mode = 1
-shading_mode = 0
-albedo_color = Color(1, 0.48235294, 0.16078432, 0.23529412)
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_w8avh"]
+render_priority = 0
+shader = ExtResource("4_pxov0")
+shader_parameter/core_color = Color(0.35, 0.06, 0, 0.18)
+shader_parameter/rim_color = Color(1, 0.35, 0.05, 0.85)
+shader_parameter/rim_power = 0.6960000093100001
 
 [node name="EmberFlower" type="Area3D" unique_id=530460245]
 script = ExtResource("1_y7po6")
 
 [node name="PlantA" parent="." unique_id=2098179391 instance=ExtResource("2_w8avh")]
-transform = Transform3D(0.3, 0, 0, 0, 0.3, 0, 0, 0, 0.3, 0, 0, 0)
+transform = Transform3D(0.135, 0, 0, 0, 0.135, 0, 0, 0, 0.135, 0.005620718, 0.13560182, 1.1920929e-07)
 
 [node name="Bell3" parent="PlantA" index="0" unique_id=468532430]
 visible = false
@@ -70,13 +69,13 @@ visible = false
 visible = false
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1830425417]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.6914063, 0)
-shape = SubResource("CapsuleShape3D_d2obq")
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.037751153, 0.5057014, -0.050276846)
+shape = SubResource("SphereShape3D_pxov0")
 
 [node name="Glow" type="MeshInstance3D" parent="." unique_id=335869124]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.85, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.04108113, 0.48191702, -0.047257096)
 cast_shadow = 0
 mesh = SubResource("SphereMesh_tjcv3")
-surface_material_override/0 = SubResource("StandardMaterial3D_d2obq")
+surface_material_override/0 = SubResource("ShaderMaterial_w8avh")
 
 [editable path="PlantA"]
