@@ -44,11 +44,24 @@ func _unhandled_input(event: InputEvent) -> void:
 		_check_quest_and_talk(ui)
 
 func _check_quest_and_talk(ui: CanvasLayer) -> void:
-	if not task_completed and player_ref != null and player_ref.has_method("has_item"):
-		if player_ref.has_item(dialogue_data.required_item):
-			task_completed = true
+	var amount_needed: int = dialogue_data.required_amount
+	var current_count: int = 0
+
+	if player_ref != null and player_ref.has_method("get_item_count"):
+		current_count = player_ref.get_item_count(dialogue_data.required_item)
+
+	if not task_completed and current_count >= amount_needed:
+		task_completed = true
+		if player_ref.has_method("remove_item"):
+			player_ref.remove_item(dialogue_data.required_item, amount_needed)
 
 	if task_completed:
 		ui.start_dialogue(dialogue_data.npc_name, dialogue_data.completed_lines)
+	elif current_count > 0 and current_count < amount_needed:
+		var remaining: int = amount_needed - current_count
+		var progress_lines: Array[String] = [
+			"Oh, you found %d %s! Could you bring me %d more?" % [current_count, dialogue_data.required_item, remaining]
+		]
+		ui.start_dialogue(dialogue_data.npc_name, progress_lines)
 	else:
 		ui.start_dialogue(dialogue_data.npc_name, dialogue_data.quest_lines)

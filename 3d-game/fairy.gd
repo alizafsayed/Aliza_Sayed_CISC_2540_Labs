@@ -94,9 +94,17 @@ func _update_animation(direction: Vector3, is_sprinting: bool) -> void:
 var inventory: Array[String] = []
 
 func add_item(item_name: String) -> void:
-	if not inventory.has(item_name):
-		inventory.append(item_name)
-		print("Picked up: ", item_name)
+	inventory.append(item_name)
+	print("Picked up: ", item_name, " (Total: ", get_item_count(item_name), ")")
 
 func has_item(item_name: String) -> bool:
 	return inventory.has(item_name)
+
+func get_item_count(item_name: String) -> int:
+	return inventory.count(item_name)
+
+func remove_item(item_name: String, count: int = 1) -> void:
+	for i in range(count):
+		var idx: int = inventory.find(item_name)
+		if idx != -1:
+			inventory.remove_at(idx)
