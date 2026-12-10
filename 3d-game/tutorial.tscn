@@ -1,5 +1,7 @@
 [gd_scene format=3 uid="uid://bkyejg3jultcu"]
 
+[ext_resource type="FontFile" uid="uid://bvn5x0t8xmf5j" path="res://immortal font.ttf" id="1_7n6eb"]
+
 [node name="Tutorial" type="Control" unique_id=670987676]
 layout_mode = 3
 anchors_preset = 15
@@ -23,9 +25,32 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -20.0
-offset_top = -20.0
-offset_right = 20.0
-offset_bottom = 20.0
+offset_left = -686.0
+offset_top = -378.0
+offset_right = 672.0
+offset_bottom = 356.0
 grow_horizontal = 2
 grow_vertical = 2
+
+[node name="Label" type="Label" parent="VBoxContainer" unique_id=1520225178]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_fonts/font = ExtResource("1_7n6eb")
+theme_override_font_sizes/font_size = 57
+text = "Greetings, fairy! You are a healer living in a magical garden 
+with other fantasy creatures. You must help 3 of your creature 
+friends by collecting the herbs they need to heal their ailments.
+
+"
+
+[node name="Label2" type="Label" parent="VBoxContainer" unique_id=507752831]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_fonts/font = ExtResource("1_7n6eb")
+theme_override_font_sizes/font_size = 52
+text = "- Press the up/down/left/right arrow keys to move in each direction
+- Press Shift and arrow key to run
+- Press Spacebar to jump
+- Press Enter to fly;  press W to fly higher and press S to fly lower
+- Walk towards creatures and press E to speak to them
+- Walk into herbs to collect them"
