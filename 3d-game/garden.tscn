@@ -125,6 +125,9 @@ text = "Press E to continue"
 [node name="EmberFlower" parent="." unique_id=530460245 instance=ExtResource("7_3lvxn")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.929036, 0.6121199, 25.961775)
 
+[node name="EmberFlower2" parent="." unique_id=119946488 instance=ExtResource("7_3lvxn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -38.826923, 0.49841177, -53.91314)
+
 [node name="Flower_3_Group" parent="." unique_id=2120818090 instance=ExtResource("2_2vcl1")]
 transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -6.8308434, 0.45988047, -3.9448261)
 
