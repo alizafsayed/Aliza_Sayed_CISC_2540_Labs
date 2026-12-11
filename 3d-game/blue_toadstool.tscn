@@ -1,0 +1,77 @@
+[gd_scene format=3 uid="uid://wovplf4c3mwt"]
+
+[ext_resource type="PackedScene" uid="uid://n43xgr2ioqv0" path="res://HandPaintedPlantPackA/PlantA.fbx" id="1_cp5vj"]
+[ext_resource type="Script" uid="uid://cjo4g8ifvht7e" path="res://collectible.gd" id="1_m0fpc"]
+[ext_resource type="Texture2D" uid="uid://fn216v7ekqgm" path="res://HandPaintedPlantPackA/Mushroom.png" id="2_ykeua"]
+[ext_resource type="Shader" uid="uid://cw42nba4vyaog" path="res://ember_flower.gdshader" id="3_ykeua"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_m0fpc"]
+albedo_texture = ExtResource("2_ykeua")
+
+[sub_resource type="SphereMesh" id="SphereMesh_m0fpc"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_1au4a"]
+render_priority = 0
+shader = ExtResource("3_ykeua")
+shader_parameter/core_color = Color(0.35, 0.06, 0, 0.18)
+shader_parameter/rim_color = Color(8.856058e-06, 0.64776206, 0.8853542, 0.8509804)
+shader_parameter/rim_power = 0.6960000093100001
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_tjcv3"]
+
+[node name="Blue Toadstool" type="Area3D" unique_id=1448223496]
+script = ExtResource("1_m0fpc")
+item_name = "Blue Toadstool"
+
+[node name="PlantA" parent="." unique_id=2098179391 instance=ExtResource("1_cp5vj")]
+transform = Transform3D(0.135, 0, 0, 0, 0.135, 0, 0, 0, 0.135, 0, 0, 0)
+
+[node name="Bell3" parent="PlantA" index="0" unique_id=468532430]
+visible = false
+
+[node name="Bell2" parent="PlantA" index="1" unique_id=2057787952]
+visible = false
+
+[node name="Flower3" parent="PlantA" index="2" unique_id=1163704319]
+visible = false
+
+[node name="Flower2" parent="PlantA" index="3" unique_id=1589093676]
+visible = false
+
+[node name="Mushroom3" parent="PlantA" index="4" unique_id=2055920010]
+visible = false
+
+[node name="Glow3" parent="PlantA/Mushroom3" index="0" unique_id=250941118]
+visible = false
+
+[node name="Mushroom2" parent="PlantA" index="5" unique_id=289092047]
+material_override = SubResource("StandardMaterial3D_m0fpc")
+
+[node name="Glow2" parent="PlantA/Mushroom2" index="0" unique_id=549736741]
+visible = false
+
+[node name="Mushroom1" parent="PlantA" index="6" unique_id=1097603898]
+visible = false
+
+[node name="Glow1" parent="PlantA/Mushroom1" index="0" unique_id=2121335807]
+visible = false
+
+[node name="Flower1" parent="PlantA" index="7" unique_id=1256347611]
+visible = false
+
+[node name="Bell1" parent="PlantA" index="8" unique_id=1166825725]
+visible = false
+
+[node name="Glow" type="MeshInstance3D" parent="." unique_id=1616533299]
+transform = Transform3D(1.3, 0, 0, 0, 1.3, 0, 0, 0, 1.3, 0.04108113, 0.57035345, -0.030489951)
+cast_shadow = 0
+mesh = SubResource("SphereMesh_m0fpc")
+surface_material_override/0 = SubResource("ShaderMaterial_1au4a")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1615751590]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.00080418587, 0.5551028, -0.044838652)
+shape = SubResource("SphereShape3D_tjcv3")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+
+[editable path="PlantA"]

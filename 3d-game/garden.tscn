@@ -17,6 +17,7 @@
 [ext_resource type="Script" uid="uid://c7t6u5p2xghn0" path="res://dialogue_data.gd" id="8_kqwv1"]
 [ext_resource type="PackedScene" uid="uid://cnkfsixslosd4" path="res://Stylized Nature MegaKit[Pro]/FBX (Unity)/Flower_1_Group.fbx" id="8_yajlf"]
 [ext_resource type="PackedScene" uid="uid://cmllyqblxrcgu" path="res://Stylized Nature MegaKit[Pro]/FBX (Unity)/Flower_4_Group.fbx" id="9_j2q2a"]
+[ext_resource type="PackedScene" uid="uid://wovplf4c3mwt" path="res://blue_toadstool.tscn" id="10_kqwv1"]
 [ext_resource type="PackedScene" uid="uid://dwmy4td6c8jux" path="res://Stylized Nature MegaKit[Pro]/FBX (Unity)/Mushroom_RedCap.fbx" id="10_rje30"]
 [ext_resource type="PackedScene" uid="uid://d3tsrprs1xi3p" path="res://Stylized Nature MegaKit[Pro]/FBX (Unity)/Birch_5.fbx" id="11_mnshv"]
 [ext_resource type="PackedScene" uid="uid://bves6ucbttma1" path="res://Stylized Nature MegaKit[Pro]/FBX/Plant_7_Big.fbx" id="12_mlbg8"]
@@ -51,7 +52,9 @@ size = Vector3(500, 1, 500)
 [sub_resource type="Resource" id="Resource_8k40q"]
 script = ExtResource("8_kqwv1")
 npc_name = "Sprout"
-quest_lines = Array[String](["Hello! Nice to see you!", "I'm so tired after using my powers to grow flowers in the garden today.", "Would you be able to get me a red ember flower and a blue toadstool?", "I'd love to turn them into an elixir for a pick-me up!"])
+required_item = "Blue Toadstool"
+quest_lines = Array[String](["Hello! Nice to see you!", "I'm so tired after using my powers to grow flowers in the garden today.", "Would you be able to get me a two blue toadstools?", "I'd love to turn them into an elixir for a pick-me up!"])
+completed_lines = Array[String](["You found the blue toadstools! Thank you so much!"])
 metadata/_custom_type_script = "uid://c7t6u5p2xghn0"
 
 [node name="Garden" type="Node3D" unique_id=357098767]
@@ -148,6 +151,18 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.929036, 0.6121199, 25.96177
 
 [node name="EmberFlower2" parent="." unique_id=119946488 instance=ExtResource("7_3lvxn")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -38.826923, 0.49841177, -53.91314)
+
+[node name="EmberFlower3" parent="." unique_id=2062817551 instance=ExtResource("7_3lvxn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -31.714043, 0.49841177, 14.274872)
+
+[node name="Blue Toadstool" parent="." unique_id=1448223496 instance=ExtResource("10_kqwv1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21.231066, 0.52628267, 11.30212)
+
+[node name="Blue Toadstool2" parent="." unique_id=1064620191 instance=ExtResource("10_kqwv1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.792679, 0.5262822, -50.344517)
+
+[node name="Blue Toadstool3" parent="." unique_id=2019343811 instance=ExtResource("10_kqwv1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 29.484564, 0.52628124, -21.646175)
 
 [node name="Flower_3_Group" parent="." unique_id=2120818090 instance=ExtResource("2_2vcl1")]
 transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -6.8308434, 0.603751, -3.9448261)
