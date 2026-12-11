@@ -13,6 +13,8 @@
 [ext_resource type="PackedScene" uid="uid://dw2shr5kf8awn" path="res://Stylized Nature MegaKit[Pro]/FBX (Unity)/CherryBlossom_1.fbx" id="6_sdfy2"]
 [ext_resource type="PackedScene" uid="uid://dgqyaecntdbeg" path="res://ember_flower.tscn" id="7_3lvxn"]
 [ext_resource type="PackedScene" uid="uid://defli4hph7o83" path="res://Stylized Nature MegaKit[Pro]/FBX (Unity)/Fern_1.fbx" id="7_ago6t"]
+[ext_resource type="PackedScene" uid="uid://dtbos5gl705f2" path="res://sprout.tscn" id="7_pu8us"]
+[ext_resource type="Script" uid="uid://c7t6u5p2xghn0" path="res://dialogue_data.gd" id="8_kqwv1"]
 [ext_resource type="PackedScene" uid="uid://cnkfsixslosd4" path="res://Stylized Nature MegaKit[Pro]/FBX (Unity)/Flower_1_Group.fbx" id="8_yajlf"]
 [ext_resource type="PackedScene" uid="uid://cmllyqblxrcgu" path="res://Stylized Nature MegaKit[Pro]/FBX (Unity)/Flower_4_Group.fbx" id="9_j2q2a"]
 [ext_resource type="PackedScene" uid="uid://dwmy4td6c8jux" path="res://Stylized Nature MegaKit[Pro]/FBX (Unity)/Mushroom_RedCap.fbx" id="10_rje30"]
@@ -45,6 +47,12 @@ size = Vector3(500, 1, 500)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_d2obq"]
 size = Vector3(500, 1, 500)
+
+[sub_resource type="Resource" id="Resource_8k40q"]
+script = ExtResource("8_kqwv1")
+npc_name = "Sprout"
+quest_lines = Array[String](["Hello! Nice to see you!", "I'm so tired after using my powers to grow flowers in the garden today.", "Would you be able to get me a red ember flower and a blue toadstool?", "I'd love to turn them into an elixir for a pick-me up!"])
+metadata/_custom_type_script = "uid://c7t6u5p2xghn0"
 
 [node name="Garden" type="Node3D" unique_id=357098767]
 
@@ -121,6 +129,19 @@ layout_mode = 2
 theme_override_fonts/font = ExtResource("6_btg6s")
 theme_override_font_sizes/font_size = 40
 text = "Press E to continue"
+
+[node name="Sprout" parent="." unique_id=1276057652 instance=ExtResource("7_pu8us")]
+transform = Transform3D(0.7449288, 0, 0.66714394, 0, 1, 0, -0.66714394, 0, 0.7449288, -44.882706, 0.57082427, -8.382412)
+dialogue_data = SubResource("Resource_8k40q")
+dialogue_ui_path = NodePath("../DialogueUI")
+
+[node name="InteractPrompt" type="Label3D" parent="Sprout" unique_id=1986983305]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.07, 0)
+billboard = 1
+text = "Press E to Talk"
+font = ExtResource("5_tjqnd")
+font_size = 54
+outline_size = 15
 
 [node name="EmberFlower" parent="." unique_id=530460245 instance=ExtResource("7_3lvxn")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.929036, 0.6121199, 25.961775)

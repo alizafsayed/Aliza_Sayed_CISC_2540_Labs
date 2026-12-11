@@ -4,6 +4,7 @@ extends CharacterBody3D
 @export var dialogue_ui_path: NodePath
 
 var player_in_range: bool = false
+var quest_started: bool = false
 var task_completed: bool = false
 var player_ref: Node = null
 
@@ -44,6 +45,11 @@ func _unhandled_input(event: InputEvent) -> void:
 		_check_quest_and_talk(ui)
 
 func _check_quest_and_talk(ui: CanvasLayer) -> void:
+	if not quest_started:
+		quest_started = true
+		ui.start_dialogue(dialogue_data.npc_name, dialogue_data.quest_lines)
+		return
+
 	var amount_needed: int = dialogue_data.required_amount
 	var current_count: int = 0
 
@@ -58,10 +64,21 @@ func _check_quest_and_talk(ui: CanvasLayer) -> void:
 	if task_completed:
 		ui.start_dialogue(dialogue_data.npc_name, dialogue_data.completed_lines)
 	elif current_count > 0 and current_count < amount_needed:
-		var remaining: int = amount_needed - current_count
-		var progress_lines: Array[String] = [
-			"Oh, you found %d %s! Could you bring me %d more?" % [current_count, dialogue_data.required_item, remaining]
-		]
+		var progress_lines: Array[String] = []
+		if dialogue_data.npc_name == "Sprout":
+			progress_lines = ["Oh, you got one! Almost there!"]
+		else:
+			var remaining: int = amount_needed - current_count
+			progress_lines = [
+				"Oh, you found %d %s! Could you bring me %d more?" % [current_count, dialogue_data.required_item, remaining]
+			]
 		ui.start_dialogue(dialogue_data.npc_name, progress_lines)
 	else:
 		ui.start_dialogue(dialogue_data.npc_name, dialogue_data.quest_lines)
+
+func _on_talk_zone_body_entered(body: Node3D) -> void:
+	pass # Replace with function body.
+
+
+func _on_talk_zone_body_exited(body: Node3D) -> void:
+	pass # Replace with function body.

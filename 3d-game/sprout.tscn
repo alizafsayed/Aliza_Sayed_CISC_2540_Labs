@@ -1,12 +1,17 @@
 [gd_scene format=3 uid="uid://dtbos5gl705f2"]
 
 [ext_resource type="PackedScene" uid="uid://cnecup6eoerqh" path="res://Groot and Sprout Pack/Forest_Spirits_Pack_v1.0/Models/GLB/Meshy_AI_Meshy_AI_Mossy_Sprout_biped_Animation_20261211_animate.glb" id="1_7ya14"]
+[ext_resource type="Script" uid="uid://b48i7yk8d434x" path="res://npc_dialogue.gd" id="1_is16i"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_tjcv3"]
 radius = 0.8652344
 height = 1.8925781
 
+[sub_resource type="SphereShape3D" id="SphereShape3D_1gqwb"]
+radius = 2.0
+
 [node name="Sprout" type="CharacterBody3D" unique_id=1276057652]
+script = ExtResource("1_is16i")
 
 [node name="Sprout Body" parent="." unique_id=403898887 instance=ExtResource("1_7ya14")]
 
@@ -51,5 +56,13 @@ autoplay = &"Idle_3"
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=418713066]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.036434293, 0.8139651, 0)
 shape = SubResource("CapsuleShape3D_tjcv3")
+
+[node name="TalkZone" type="Area3D" parent="." unique_id=1958913737]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="TalkZone" unique_id=1348205660]
+shape = SubResource("SphereShape3D_1gqwb")
+
+[connection signal="body_entered" from="TalkZone" to="." method="_on_talk_zone_body_entered"]
+[connection signal="body_exited" from="TalkZone" to="." method="_on_talk_zone_body_exited"]
 
 [editable path="Sprout Body"]
