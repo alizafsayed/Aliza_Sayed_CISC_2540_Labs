@@ -1,6 +1,9 @@
 [gd_scene format=3 uid="uid://bkyejg3jultcu"]
 
+[ext_resource type="Script" uid="uid://bk3ejxiu3petj" path="res://tutorial.gd" id="1_5mrt3"]
 [ext_resource type="FontFile" uid="uid://bvn5x0t8xmf5j" path="res://immortal font.ttf" id="1_7n6eb"]
+[ext_resource type="Texture2D" uid="uid://nfbjbqnnlaw3" path="res://garden_background.png" id="2_rwowx"]
+[ext_resource type="FontFile" uid="uid://bt62mjfpgqcou" path="res://enchanted font.otf" id="4_hu44a"]
 
 [node name="Tutorial" type="Control" unique_id=670987676]
 layout_mode = 3
@@ -9,6 +12,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_5mrt3")
 
 [node name="TextureRect" type="TextureRect" parent="." unique_id=1660387532]
 layout_mode = 1
@@ -17,40 +21,61 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+texture = ExtResource("2_rwowx")
+expand_mode = 1
 
-[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=159452893]
+[node name="PanelContainer" type="PanelContainer" parent="." unique_id=76762755]
 layout_mode = 1
-anchors_preset = 8
+anchors_preset = 5
 anchor_left = 0.5
-anchor_top = 0.5
 anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -686.0
-offset_top = -378.0
-offset_right = 672.0
-offset_bottom = 356.0
+offset_left = -863.5
+offset_top = 80.0
+offset_right = 863.5
+offset_bottom = 861.0
 grow_horizontal = 2
-grow_vertical = 2
 
-[node name="Label" type="Label" parent="VBoxContainer" unique_id=1520225178]
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer" unique_id=159452893]
+layout_mode = 2
+size_flags_vertical = 4
+
+[node name="Label" type="Label" parent="PanelContainer/VBoxContainer" unique_id=1520225178]
 layout_mode = 2
 size_flags_horizontal = 4
 theme_override_fonts/font = ExtResource("1_7n6eb")
-theme_override_font_sizes/font_size = 57
+theme_override_font_sizes/font_size = 54
 text = "Greetings, fairy! You are a healer living in a magical garden 
-with other fantasy creatures. You must help 3 of your creature 
+with other fantasy creatures. You must help your creature 
 friends by collecting the herbs they need to heal their ailments.
-
 "
 
-[node name="Label2" type="Label" parent="VBoxContainer" unique_id=507752831]
+[node name="Label2" type="Label" parent="PanelContainer/VBoxContainer" unique_id=507752831]
 layout_mode = 2
 size_flags_horizontal = 4
 theme_override_fonts/font = ExtResource("1_7n6eb")
-theme_override_font_sizes/font_size = 52
+theme_override_font_sizes/font_size = 46
 text = "- Press the up/down/left/right arrow keys to move in each direction
 - Press Shift and arrow key to run
 - Press Spacebar to jump
 - Press Enter to fly;  press W to fly higher and press S to fly lower
 - Walk towards creatures and press E to speak to them
 - Walk into herbs to collect them"
+
+[node name="PlayButton" type="Button" parent="." unique_id=801618842]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -95.0
+offset_top = -150.0
+offset_right = 95.0
+offset_bottom = -57.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_fonts/font = ExtResource("4_hu44a")
+theme_override_font_sizes/font_size = 100
+text = "Play"
+
+[connection signal="pressed" from="PlayButton" to="." method="_on_play_button_pressed"]
