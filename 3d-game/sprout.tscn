@@ -1,0 +1,55 @@
+[gd_scene format=3 uid="uid://dtbos5gl705f2"]
+
+[ext_resource type="PackedScene" uid="uid://cnecup6eoerqh" path="res://Groot and Sprout Pack/Forest_Spirits_Pack_v1.0/Models/GLB/Meshy_AI_Meshy_AI_Mossy_Sprout_biped_Animation_20261211_animate.glb" id="1_7ya14"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_tjcv3"]
+radius = 0.8652344
+height = 1.8925781
+
+[node name="Sprout" type="CharacterBody3D" unique_id=1276057652]
+
+[node name="Sprout Body" parent="." unique_id=403898887 instance=ExtResource("1_7ya14")]
+
+[node name="Skeleton3D" parent="Sprout Body/SmartRigArmature" parent_id_path=PackedInt32Array(403898887, 1635308478) index="0" unique_id=1966971721]
+bones/0/position = Vector3(0.00010917057, 0.3172508, 0.045620065)
+bones/0/rotation = Quaternion(-0.03800977, -0.00080233946, -0.00972525, 0.9992297)
+bones/1/rotation = Quaternion(0.028973652, -0.001162055, 0.0005360352, 0.99957937)
+bones/2/rotation = Quaternion(-0.06512645, -0.021645395, -0.0007033672, 0.997642)
+bones/3/rotation = Quaternion(-5.000418e-10, 7.114055e-06, -1.7346577e-12, 1)
+bones/4/rotation = Quaternion(0.062475108, -0.071962275, 0.4528831, 0.8864623)
+bones/5/rotation = Quaternion(0.017830083, -0.0132272085, -0.013575441, 0.9996614)
+bones/7/rotation = Quaternion(-0.5862857, -0.37983537, 0.6184265, -0.35992062)
+bones/8/rotation = Quaternion(0.3912431, 0.24279523, 0.021943837, 0.8874108)
+bones/9/rotation = Quaternion(-0.013118599, -0.026478004, 0.10767931, 0.9937465)
+bones/10/rotation = Quaternion(0.042947482, 0.043312415, 0.091756724, 0.9939117)
+bones/11/rotation = Quaternion(0.049486596, 0.9715384, 0.2262155, 0.04990694)
+bones/12/rotation = Quaternion(-0.45500168, -0.025117332, 0.041415736, 0.88917226)
+bones/13/rotation = Quaternion(0.086320765, 0.6181912, 0.12620082, 0.7710135)
+bones/14/rotation = Quaternion(-0.0029435689, 0.044528726, -0.006970213, 0.99897957)
+bones/15/rotation = Quaternion(0.60485506, -0.37619218, 0.58170885, 0.39273983)
+bones/16/rotation = Quaternion(0.41608515, -0.2417785, -0.027050383, 0.87617606)
+bones/17/rotation = Quaternion(-0.013117462, 0.026487168, -0.10768117, 0.9937461)
+bones/18/rotation = Quaternion(0.042906117, -0.043351825, -0.09238917, 0.9938531)
+bones/19/rotation = Quaternion(-0.05009307, 0.9714881, 0.22625273, -0.050114)
+bones/20/rotation = Quaternion(-0.45499372, 0.025117567, -0.04142397, 0.88917595)
+bones/21/rotation = Quaternion(0.086756326, -0.6180768, -0.12575884, 0.7711285)
+bones/22/rotation = Quaternion(-0.0029435358, -0.044528894, 0.0069694207, 0.99897945)
+bones/24/position = Vector3(0.1335931, -0.00918821, 0.013819056)
+bones/24/rotation = Quaternion(0.10269322, -0.047529295, 0.9933013, -0.023403779)
+bones/25/rotation = Quaternion(-0.24819645, 0.027471464, -0.008759756, 0.9682805)
+bones/26/rotation = Quaternion(0.669292, 0.035784345, 0.024454616, 0.7417344)
+bones/27/rotation = Quaternion(0.012074047, -0.041331444, -0.00012595337, 0.9990726)
+bones/28/position = Vector3(-0.13359275, -0.009187988, 0.013819786)
+bones/28/rotation = Quaternion(-0.18655422, -0.06513877, 0.97918534, 0.0463736)
+bones/29/rotation = Quaternion(-0.10208813, -0.023440352, 0.0033584242, 0.9944935)
+bones/30/rotation = Quaternion(0.57059634, -0.004376367, 0.035184816, 0.82046497)
+bones/31/rotation = Quaternion(0.008015708, 0.040828023, 8.425397e-05, 0.99913406)
+
+[node name="AnimationPlayer" parent="Sprout Body" index="1" unique_id=900289391]
+autoplay = &"Idle_3"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=418713066]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.036434293, 0.8139651, 0)
+shape = SubResource("CapsuleShape3D_tjcv3")
+
+[editable path="Sprout Body"]
