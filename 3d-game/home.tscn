@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://blpbxotdbmo60"]
 
 [ext_resource type="Texture2D" uid="uid://nfbjbqnnlaw3" path="res://garden_background.png" id="1_tt30a"]
+[ext_resource type="FontFile" uid="uid://bt62mjfpgqcou" path="res://enchanted font.otf" id="2_1ey7h"]
 
 [node name="home" type="Control" unique_id=1259294079]
 layout_mode = 3
@@ -22,6 +23,48 @@ expand_mode = 1
 stretch_mode = 6
 
 [node name="Title" type="VBoxContainer" parent="." unique_id=245087572]
-layout_mode = 0
-offset_right = 40.0
-offset_bottom = 40.0
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -626.0
+offset_top = -450.0
+offset_right = 626.0
+offset_bottom = 510.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 650
+
+[node name="Label" type="Label" parent="Title" unique_id=821932383]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0.043137256, 0.18431373, 0.49411765, 1)
+theme_override_constants/outline_size = 35
+theme_override_fonts/font = ExtResource("2_1ey7h")
+theme_override_font_sizes/font_size = 150
+text = "Fairy Healer's Glade"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Title" unique_id=1573454516]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_constants/separation = 60
+
+[node name="PlayButton" type="Button" parent="Title/HBoxContainer" unique_id=1442240303]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_colors/font_outline_color = Color(0.043137256, 0.18431373, 0.49411765, 1)
+theme_override_constants/outline_size = 30
+theme_override_fonts/font = ExtResource("2_1ey7h")
+theme_override_font_sizes/font_size = 150
+text = "Play"
+
+[node name="TutorialButton" type="Button" parent="Title/HBoxContainer" unique_id=344513416]
+layout_mode = 2
+theme_override_colors/font_outline_color = Color(0.09411765, 0.1882353, 0.47843137, 1)
+theme_override_constants/outline_size = 30
+theme_override_constants/h_separation = 0
+theme_override_fonts/font = ExtResource("2_1ey7h")
+theme_override_font_sizes/font_size = 150
+text = "Tutorial"
