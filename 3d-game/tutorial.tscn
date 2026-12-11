@@ -46,7 +46,8 @@ theme_override_fonts/font = ExtResource("1_7n6eb")
 theme_override_font_sizes/font_size = 54
 text = "Greetings, fairy! You are a healer living in a magical garden 
 with other fantasy creatures. You must help your creature 
-friends by collecting the herbs they need to heal their ailments.
+friends by collecting the herbs they need to heal their ailments. 
+You may also choose to explore the garden to your liking!
 "
 
 [node name="Label2" type="Label" parent="PanelContainer/VBoxContainer" unique_id=507752831]
