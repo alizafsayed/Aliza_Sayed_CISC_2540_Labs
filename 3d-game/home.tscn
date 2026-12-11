@@ -49,7 +49,7 @@ text = "Fairy Healer's Glade"
 [node name="HBoxContainer" type="HBoxContainer" parent="Title" unique_id=1573454516]
 layout_mode = 2
 size_flags_horizontal = 4
-theme_override_constants/separation = 60
+theme_override_constants/separation = 80
 
 [node name="PlayButton" type="Button" parent="Title/HBoxContainer" unique_id=1442240303]
 layout_mode = 2
