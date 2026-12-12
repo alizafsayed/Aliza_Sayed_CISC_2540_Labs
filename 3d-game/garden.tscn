@@ -20,6 +20,7 @@
 [ext_resource type="PackedScene" uid="uid://bh4mblv6hd6kv" path="res://baby_groot.tscn" id="9_kml3e"]
 [ext_resource type="PackedScene" uid="uid://wovplf4c3mwt" path="res://blue_toadstool.tscn" id="10_kqwv1"]
 [ext_resource type="PackedScene" uid="uid://dwmy4td6c8jux" path="res://Stylized Nature MegaKit[Pro]/FBX (Unity)/Mushroom_RedCap.fbx" id="10_rje30"]
+[ext_resource type="Script" uid="uid://c1jbvw3wr1rx0" path="res://ending_ui.gd" id="10_s2bjb"]
 [ext_resource type="PackedScene" uid="uid://d3tsrprs1xi3p" path="res://Stylized Nature MegaKit[Pro]/FBX (Unity)/Birch_5.fbx" id="11_mnshv"]
 [ext_resource type="PackedScene" uid="uid://bves6ucbttma1" path="res://Stylized Nature MegaKit[Pro]/FBX/Plant_7_Big.fbx" id="12_mlbg8"]
 [ext_resource type="PackedScene" uid="uid://dtdk8dr12kpau" path="res://Stylized Nature MegaKit[Pro]/FBX/Plant_4.fbx" id="13_55p0u"]
@@ -189,6 +190,50 @@ font_size = 54
 outline_size = 15
 
 [node name="Ending UI" type="CanvasLayer" parent="." unique_id=2116644091]
+layer = 10
+visible = false
+script = ExtResource("10_s2bjb")
+
+[node name="PanelContainer" type="PanelContainer" parent="Ending UI" unique_id=26864416]
+custom_minimum_size = Vector2(1100, 450)
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -550.0
+offset_top = -246.5
+offset_right = 550.0
+offset_bottom = 246.5
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="Ending UI/PanelContainer" unique_id=1554159924]
+layout_mode = 2
+theme_override_constants/margin_left = 32
+theme_override_constants/margin_top = 32
+theme_override_constants/margin_right = 32
+theme_override_constants/margin_bottom = 32
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Ending UI/PanelContainer/MarginContainer" unique_id=1764867392]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="Label" type="Label" parent="Ending UI/PanelContainer/MarginContainer/VBoxContainer" unique_id=1698884945]
+custom_minimum_size = Vector2(1000, 0)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("6_btg6s")
+theme_override_font_sizes/font_size = 100
+text = "Good job, you helped all of your friends!"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="HomeButton" type="Button" parent="Ending UI/PanelContainer/MarginContainer/VBoxContainer" unique_id=601308926]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("6_btg6s")
+theme_override_font_sizes/font_size = 50
+text = "Return to Homescreen"
 
 [node name="EmberFlower" parent="." unique_id=530460245 instance=ExtResource("7_3lvxn")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.929036, 0.6121199, 25.961775)
