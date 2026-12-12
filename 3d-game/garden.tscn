@@ -188,6 +188,8 @@ font = ExtResource("5_tjqnd")
 font_size = 54
 outline_size = 15
 
+[node name="Ending UI" type="CanvasLayer" parent="." unique_id=2116644091]
+
 [node name="EmberFlower" parent="." unique_id=530460245 instance=ExtResource("7_3lvxn")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.929036, 0.6121199, 25.961775)
 
