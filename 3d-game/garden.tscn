@@ -44,7 +44,7 @@ albedo_color = Color(0.3764706, 0.7176471, 0.36862746, 1)
 
 [sub_resource type="BoxMesh" id="BoxMesh_tjcv3"]
 material = SubResource("StandardMaterial3D_m30i6")
-size = Vector3(500, 1, 500)
+size = Vector3(300, 1, 300)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_d2obq"]
 size = Vector3(500, 1, 500)
@@ -69,6 +69,7 @@ shadow_enabled = true
 [node name="Ground" type="StaticBody3D" parent="." unique_id=1856774968]
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="Ground" unique_id=426989165]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.7271233, 0.00018310547, 0.3553276)
 mesh = SubResource("BoxMesh_tjcv3")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Ground" unique_id=688646620]
@@ -155,6 +156,33 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -38.826923, 0.49841177, -53.9
 [node name="EmberFlower3" parent="." unique_id=2062817551 instance=ExtResource("7_3lvxn")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -31.714043, 0.49841177, 14.274872)
 
+[node name="EmberFlower4" parent="." unique_id=1676896599 instance=ExtResource("7_3lvxn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -56.38938, 0.6121199, -32.505928)
+
+[node name="EmberFlower5" parent="." unique_id=1013977964 instance=ExtResource("7_3lvxn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -92.54023, 0.49841177, -93.08403)
+
+[node name="EmberFlower6" parent="." unique_id=1763698771 instance=ExtResource("7_3lvxn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -88.77483, 0.49841177, -34.057426)
+
+[node name="EmberFlower8" parent="." unique_id=989051848 instance=ExtResource("7_3lvxn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 89.91934, 0.49841177, 69.26815)
+
+[node name="EmberFlower15" parent="." unique_id=600498594 instance=ExtResource("7_3lvxn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.9999924, 0.49841177, -262.7394)
+
+[node name="EmberFlower9" parent="." unique_id=1934494873 instance=ExtResource("7_3lvxn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 97.03222, 0.49841177, 137.45616)
+
+[node name="EmberFlower10" parent="." unique_id=809455545 instance=ExtResource("7_3lvxn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 72.35688, 0.6121199, 90.67536)
+
+[node name="EmberFlower11" parent="." unique_id=1990745037 instance=ExtResource("7_3lvxn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 36.20603, 0.49841177, 30.09726)
+
+[node name="EmberFlower12" parent="." unique_id=1205538238 instance=ExtResource("7_3lvxn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 39.971428, 0.49841177, 89.12386)
+
 [node name="Blue Toadstool" parent="." unique_id=1448223496 instance=ExtResource("10_kqwv1")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21.231066, 0.52628267, 11.30212)
 
@@ -163,6 +191,36 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.792679, 0.5262822, -50.344
 
 [node name="Blue Toadstool3" parent="." unique_id=2019343811 instance=ExtResource("10_kqwv1")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 29.484564, 0.52628124, -21.646175)
+
+[node name="Blue Toadstool4" parent="." unique_id=747858562 instance=ExtResource("10_kqwv1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 85.007484, 0.52628267, 79.172455)
+
+[node name="Blue Toadstool5" parent="." unique_id=838658992 instance=ExtResource("10_kqwv1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 74.5691, 0.5262822, 17.525822)
+
+[node name="Blue Toadstool6" parent="." unique_id=1215508634 instance=ExtResource("10_kqwv1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 93.26099, 0.52628124, 46.224163)
+
+[node name="Blue Toadstool7" parent="." unique_id=1493283195 instance=ExtResource("10_kqwv1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -123.29625, 0.52628267, 43.43444)
+
+[node name="Blue Toadstool8" parent="." unique_id=371660245 instance=ExtResource("10_kqwv1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -133.73463, 0.5262822, -18.212196)
+
+[node name="Blue Toadstool9" parent="." unique_id=1488104644 instance=ExtResource("10_kqwv1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -115.04275, 0.52628124, 10.486145)
+
+[node name="Blue Toadstool10" parent="." unique_id=1277948383 instance=ExtResource("10_kqwv1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -59.51983, 0.52628267, 111.30478)
+
+[node name="Blue Toadstool11" parent="." unique_id=107745894 instance=ExtResource("10_kqwv1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -69.95821, 0.5262822, 49.658142)
+
+[node name="Blue Toadstool12" parent="." unique_id=707765478 instance=ExtResource("10_kqwv1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -51.266327, 0.52628124, 78.35648)
+
+[node name="Blue Toadstool13" parent="." unique_id=1948937235 instance=ExtResource("10_kqwv1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 112.32536, 0.52628267, -120.24729)
 
 [node name="Flower_3_Group" parent="." unique_id=2120818090 instance=ExtResource("2_2vcl1")]
 transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -6.8308434, 0.603751, -3.9448261)
@@ -233,6 +291,194 @@ transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -19.888445, 0.55138093, -14.1
 [node name="Flower_2_Group4" parent="." unique_id=1163812431 instance=ExtResource("3_gc0xh")]
 transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -60.81811, 0.55138093, -25.568472)
 
+[node name="Flower_3_Group11" parent="." unique_id=1864175858 instance=ExtResource("2_2vcl1")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 68.65643, 0.60373574, 105.30029)
+
+[node name="Flower_3_Group2" type="MeshInstance3D" parent="Flower_3_Group11" unique_id=1638757751]
+transform = Transform3D(100, 0, 0, 0, -1.1920929e-05, 99.99999, 0, -99.99999, -1.1920929e-05, -63.013325, 0, -6.199539)
+mesh = ExtResource("4_6m3kv")
+
+[node name="Flower_3_Group12" parent="." unique_id=157343363 instance=ExtResource("2_2vcl1")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 15.979099, 0.60373574, 130.83322)
+
+[node name="Flower_3_Group3" type="MeshInstance3D" parent="Flower_3_Group12" unique_id=1804886488]
+transform = Transform3D(100, 0, 0, 0, -1.1920929e-05, 99.99999, 0, -99.99999, -1.1920929e-05, 34.572834, 0, -20.65813)
+mesh = ExtResource("4_6m3kv")
+
+[node name="Flower_3_Group6" type="MeshInstance3D" parent="Flower_3_Group12" unique_id=1932562677]
+transform = Transform3D(100, 0, 0, 0, -1.1920929e-05, 99.99999, 0, -99.99999, -1.1920929e-05, -6.392427, 0, -85.127495)
+mesh = ExtResource("4_6m3kv")
+
+[node name="Flower_3_Group13" parent="." unique_id=1924120010 instance=ExtResource("2_2vcl1")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 49.01947, 0.60373574, 136.84009)
+
+[node name="Flower_3_Group2" type="MeshInstance3D" parent="Flower_3_Group13" unique_id=1153072705]
+transform = Transform3D(100, 0, 0, 0, -1.1920929e-05, 99.99999, 0, -99.99999, -1.1920929e-05, -63.013325, 0, -6.199539)
+mesh = ExtResource("4_6m3kv")
+
+[node name="Flower_3_Group3" type="MeshInstance3D" parent="Flower_3_Group13" unique_id=1609154037]
+transform = Transform3D(100, 0, 0, 0, -1.1920929e-05, 99.99999, 0, -99.99999, -1.1920929e-05, 34.572834, 0, -20.65813)
+mesh = ExtResource("4_6m3kv")
+
+[node name="Flower_3_Group5" type="MeshInstance3D" parent="Flower_3_Group13" unique_id=869729202]
+transform = Transform3D(100, 0, 0, 0, -1.1920929e-05, 99.99999, 0, -99.99999, -1.1920929e-05, 23.588268, 0, -90.05611)
+mesh = ExtResource("4_6m3kv")
+
+[node name="Flower_3_Group14" parent="." unique_id=995597293 instance=ExtResource("2_2vcl1")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 45.788284, 0.60373574, 98.16475)
+
+[node name="Flower_3_Group2" type="MeshInstance3D" parent="Flower_3_Group14" unique_id=1618906552]
+transform = Transform3D(100, 0, 0, 0, -1.1920929e-05, 99.99999, 0, -99.99999, -1.1920929e-05, -63.01332, 0, -6.199539)
+mesh = ExtResource("4_6m3kv")
+
+[node name="Flower_3_Group3" type="MeshInstance3D" parent="Flower_3_Group14" unique_id=451658535]
+transform = Transform3D(100, 0, 0, 0, -1.1920929e-05, 99.99999, 0, -99.99999, -1.1920929e-05, 34.572838, 0, -20.65813)
+mesh = ExtResource("4_6m3kv")
+
+[node name="Flower_3_Group15" parent="." unique_id=509991436 instance=ExtResource("2_2vcl1")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 87.9408, 0.60373574, 129.30904)
+
+[node name="Flower_3_Group16" parent="." unique_id=683371654 instance=ExtResource("2_2vcl1")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 94.12419, 0.60373574, 28.602173)
+
+[node name="Flower_3_Group2" type="MeshInstance3D" parent="Flower_3_Group16" unique_id=406363247]
+transform = Transform3D(100, 0, 0, 0, -1.1920929e-05, 99.99999, 0, -99.99999, -1.1920929e-05, -36.81895, 0, 39.595932)
+mesh = ExtResource("4_6m3kv")
+
+[node name="Flower_3_Group17" parent="." unique_id=1687446059 instance=ExtResource("2_2vcl1")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 41.44686, 0.60373574, 54.1351)
+
+[node name="Flower_3_Group2" type="MeshInstance3D" parent="Flower_3_Group17" unique_id=1732405113]
+transform = Transform3D(100, 0, 0, 0, -1.1920929e-05, 99.99999, 0, -99.99999, -1.1920929e-05, -63.013325, 0, -6.199539)
+mesh = ExtResource("4_6m3kv")
+
+[node name="Flower_3_Group3" type="MeshInstance3D" parent="Flower_3_Group17" unique_id=408656520]
+transform = Transform3D(100, 0, 0, 0, -1.1920929e-05, 99.99999, 0, -99.99999, -1.1920929e-05, 34.572838, 0, -20.65813)
+mesh = ExtResource("4_6m3kv")
+
+[node name="Flower_3_Group18" parent="." unique_id=286222231 instance=ExtResource("2_2vcl1")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 74.48723, 0.60373574, 60.141975)
+
+[node name="Flower_3_Group2" type="MeshInstance3D" parent="Flower_3_Group18" unique_id=1090143688]
+transform = Transform3D(100, 0, 0, 0, -1.1920929e-05, 99.99999, 0, -99.99999, -1.1920929e-05, -63.01332, 0, -6.199539)
+mesh = ExtResource("4_6m3kv")
+
+[node name="Flower_3_Group19" parent="." unique_id=1722413500 instance=ExtResource("2_2vcl1")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 71.25605, 0.60373574, 21.466629)
+
+[node name="Flower_3_Group2" type="MeshInstance3D" parent="Flower_3_Group19" unique_id=196405168]
+transform = Transform3D(100, 0, 0, 0, -1.1920929e-05, 99.99999, 0, -99.99999, -1.1920929e-05, -36.81895, 0, 39.595932)
+mesh = ExtResource("4_6m3kv")
+
+[node name="Flower_3_Group20" parent="." unique_id=202710769 instance=ExtResource("2_2vcl1")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 113.40857, 0.60373574, 52.610916)
+
+[node name="Flower_2_Group6" parent="." unique_id=205798348 instance=ExtResource("3_gc0xh")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 77.29724, 0.5513657, 126.505035)
+
+[node name="Flower_2_Group7" parent="." unique_id=660763560 instance=ExtResource("3_gc0xh")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 1.0120316, 0.5513657, 120.58682)
+
+[node name="Flower_2_Group8" parent="." unique_id=1972001398 instance=ExtResource("3_gc0xh")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 123.83539, 0.5513657, 137.80423)
+
+[node name="Flower_2_Group9" parent="." unique_id=1035713232 instance=ExtResource("3_gc0xh")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 55.59883, 0.5513657, 95.06056)
+
+[node name="Flower_2_Group10" parent="." unique_id=1541123216 instance=ExtResource("3_gc0xh")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 14.669163, 0.5513657, 83.67664)
+
+[node name="Flower_3_Group22" parent="." unique_id=1877533495 instance=ExtResource("2_2vcl1")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 100.80522, 0.603751, 118.490486)
+
+[node name="Flower_3_Group2" type="MeshInstance3D" parent="Flower_3_Group22" unique_id=14191436]
+transform = Transform3D(100, 0, 0, 0, -1.1920929e-05, 99.99999, 0, -99.99999, -1.1920929e-05, -63.01332, 0, -6.199539)
+mesh = ExtResource("4_6m3kv")
+
+[node name="Flower_3_Group23" parent="." unique_id=781902895 instance=ExtResource("2_2vcl1")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 133.8456, 0.603751, 124.49736)
+
+[node name="Flower_3_Group2" type="MeshInstance3D" parent="Flower_3_Group23" unique_id=465570583]
+transform = Transform3D(100, 0, 0, 0, -1.1920929e-05, 99.99999, 0, -99.99999, -1.1920929e-05, -63.01332, 0, -6.199539)
+mesh = ExtResource("4_6m3kv")
+
+[node name="Flower_3_Group4" type="MeshInstance3D" parent="Flower_3_Group23" unique_id=50357151]
+transform = Transform3D(100, 0, 0, 0, -1.1920929e-05, 99.99999, 0, -99.99999, -1.1920929e-05, -85.48706, 0, -51.00879)
+mesh = ExtResource("4_6m3kv")
+
+[node name="Flower_3_Group24" parent="." unique_id=1945054923 instance=ExtResource("2_2vcl1")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 130.61441, 0.603751, 85.822014)
+
+[node name="Flower_3_Group2" type="MeshInstance3D" parent="Flower_3_Group24" unique_id=2012153201]
+transform = Transform3D(100, 0, 0, 0, -1.1920929e-05, 99.99999, 0, -99.99999, -1.1920929e-05, -63.013325, 0, -6.199539)
+mesh = ExtResource("4_6m3kv")
+
+[node name="Flower_3_Group4" type="MeshInstance3D" parent="Flower_3_Group24" unique_id=2020417511]
+transform = Transform3D(100, 0, 0, 0, -1.1920929e-05, 99.99999, 0, -99.99999, -1.1920929e-05, -85.48707, 0, -51.008785)
+mesh = ExtResource("4_6m3kv")
+
+[node name="Flower_3_Group5" type="MeshInstance3D" parent="Flower_3_Group24" unique_id=1613553921]
+transform = Transform3D(100, 0, 0, 0, -1.1920929e-05, 99.99999, 0, -99.99999, -1.1920929e-05, -10.98457, 0, -69.39798)
+mesh = ExtResource("4_6m3kv")
+
+[node name="Flower_3_Group27" parent="." unique_id=833837088 instance=ExtResource("2_2vcl1")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 126.27299, 0.603751, 41.792366)
+
+[node name="Flower_2_Group12" parent="." unique_id=1050856634 instance=ExtResource("3_gc0xh")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 85.83816, 0.55138093, 108.24409)
+
+[node name="Flower_2_Group14" parent="." unique_id=207539761 instance=ExtResource("3_gc0xh")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 140.42496, 0.55138093, 82.71782)
+
+[node name="Flower_2_Group15" parent="." unique_id=1040466757 instance=ExtResource("3_gc0xh")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 99.495285, 0.55138093, 71.33391)
+
+[node name="Flower_2_Group23" parent="." unique_id=1377894051 instance=ExtResource("3_gc0xh")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -121.41939, 0.55138093, 72.01852)
+
+[node name="Flower_3_Group56" parent="." unique_id=802551719 instance=ExtResource("2_2vcl1")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -75.64331, 0.60373574, 72.06158)
+
+[node name="Flower_3_Group2" type="MeshInstance3D" parent="Flower_3_Group56" unique_id=1677624463]
+transform = Transform3D(100, 0, 0, 0, -1.1920929e-05, 99.99999, 0, -99.99999, -1.1920929e-05, -22.473734, 0, -44.809246)
+mesh = ExtResource("4_6m3kv")
+
+[node name="Flower_3_Group57" parent="." unique_id=1993328610 instance=ExtResource("2_2vcl1")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -128.32065, 0.60373574, 97.5945)
+
+[node name="Flower_3_Group58" parent="." unique_id=1389158568 instance=ExtResource("2_2vcl1")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -95.28027, 0.60373574, 103.60138)
+
+[node name="Flower_3_Group60" parent="." unique_id=919930710 instance=ExtResource("2_2vcl1")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -56.358917, 0.60373574, 96.07033)
+
+[node name="Flower_2_Group29" parent="." unique_id=1184600118 instance=ExtResource("3_gc0xh")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -114.16867, 0.5513657, 138.51997)
+
+[node name="Birch_5" parent="." unique_id=435450618 instance=ExtResource("11_mnshv")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 31.059793, 1.3571554, -8.704366)
+
+[node name="Birch_6" parent="." unique_id=2133149770 instance=ExtResource("11_mnshv")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -38.037567, 1.3571554, 6.0420084)
+
+[node name="Birch_7" parent="." unique_id=1406526033 instance=ExtResource("11_mnshv")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -48.35679, 1.3571554, -27.412933)
+
+[node name="Birch_8" parent="." unique_id=219136296 instance=ExtResource("11_mnshv")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -31.397636, 1.3571554, 49.889114)
+
+[node name="Birch_9" parent="." unique_id=102958352 instance=ExtResource("11_mnshv")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 22.914017, 1.3571554, 46.31852)
+
+[node name="Birch_11" parent="." unique_id=751327057 instance=ExtResource("11_mnshv")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -59.27959, 1.3571554, -118.9055)
+
+[node name="Birch_12" parent="." unique_id=1283447654 instance=ExtResource("11_mnshv")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -105.852234, 1.3571554, -14.5881195)
+
+[node name="Birch_13" parent="." unique_id=1119731811 instance=ExtResource("11_mnshv")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -101.154816, 1.3571554, -87.69629)
+
 [node name="TwistedTree_5" parent="." unique_id=2106047266 instance=ExtResource("4_qb2l5")]
 transform = Transform3D(2.01, 0, 0, 0, 2.01, 0, 0, 0, 2.01, 6.879481, 0.9049655, -15.299952)
 
@@ -247,12 +493,6 @@ transform = Transform3D(2.01, 0, 0, 0, 2.01, 0, 0, 0, 2.01, 69.01164, 0.9049655,
 
 [node name="TwistedTree_9" parent="." unique_id=1526883258 instance=ExtResource("4_qb2l5")]
 transform = Transform3D(2.01, 0, 0, 0, 2.01, 0, 0, 0, 2.01, 20.3712, 0.9049655, 89.713066)
-
-[node name="TwistedTree_10" parent="." unique_id=1748225818 instance=ExtResource("4_qb2l5")]
-transform = Transform3D(2.01, 0, 0, 0, 2.01, 0, 0, 0, 2.01, -109.43517, 0.9049656, -155.566)
-
-[node name="TwistedTree_11" parent="." unique_id=242983922 instance=ExtResource("4_qb2l5")]
-transform = Transform3D(2.01, 0, 0, 0, 2.01, 0, 0, 0, 2.01, -175.91586, 0.9049656, -146.25406)
 
 [node name="TwistedTree_12" parent="." unique_id=1822653717 instance=ExtResource("4_qb2l5")]
 transform = Transform3D(2.01, 0, 0, 0, 2.01, 0, 0, 0, 2.01, 21.803482, 0.9049655, -106.95733)
@@ -278,6 +518,57 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -50.420715, 1.016668, -17.267
 [node name="Rock_Medium_8" parent="." unique_id=1163925799 instance=ExtResource("5_i01nk")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -53.48165, 1.016668, 15.18586)
 
+[node name="Rock_Medium_9" parent="." unique_id=249386638 instance=ExtResource("5_i01nk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 96.269035, 1.016668, -88.41249)
+
+[node name="Rock_Medium_10" parent="." unique_id=1559320112 instance=ExtResource("5_i01nk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 130.57266, 1.016668, -68.312454)
+
+[node name="Rock_Medium_11" parent="." unique_id=343331015 instance=ExtResource("5_i01nk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 112.65719, 1.016668, -39.230118)
+
+[node name="Rock_Medium_12" parent="." unique_id=740470060 instance=ExtResource("5_i01nk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 49.510056, 1.016668, -88.98506)
+
+[node name="Rock_Medium_13" parent="." unique_id=605629892 instance=ExtResource("5_i01nk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 46.44912, 1.016668, -56.531296)
+
+[node name="Rock_Medium_15" parent="." unique_id=1985700422 instance=ExtResource("5_i01nk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -122.16333, 1.016668, -41.960022)
+
+[node name="Rock_Medium_16" parent="." unique_id=1015669341 instance=ExtResource("5_i01nk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -140.0788, 1.016668, -12.877684)
+
+[node name="Rock_Medium_19" parent="." unique_id=1263945747 instance=ExtResource("5_i01nk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -143.59488, 1.016668, 149.46626)
+
+[node name="Flower_2_Group47" parent="." unique_id=810469068 instance=ExtResource("3_gc0xh")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 8.98407, 0.5513657, 74.14828)
+
+[node name="Rock_Medium_54" parent="." unique_id=996937505 instance=ExtResource("5_i01nk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.867355, 1.016668, 70.09142)
+
+[node name="Rock_Medium_55" parent="." unique_id=565253495 instance=ExtResource("5_i01nk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.048111, 1.016668, 99.17376)
+
+[node name="Rock_Medium_42" parent="." unique_id=899747115 instance=ExtResource("5_i01nk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 114.02478, 1.016668, -122.681274)
+
+[node name="Rock_Medium_43" parent="." unique_id=2084241724 instance=ExtResource("5_i01nk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 110.96385, 1.016668, -90.22751)
+
+[node name="Rock_Medium_45" parent="." unique_id=1232426802 instance=ExtResource("5_i01nk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -55.719757, 1.016668, -137.56808)
+
+[node name="Rock_Medium_46" parent="." unique_id=546146018 instance=ExtResource("5_i01nk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -73.63522, 1.016668, -108.485756)
+
+[node name="Rock_Medium_48" parent="." unique_id=1637345228 instance=ExtResource("5_i01nk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -139.84329, 1.016668, -125.786934)
+
+[node name="Rock_Medium_51" parent="." unique_id=1495170167 instance=ExtResource("5_i01nk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 147.16475, 1.016668, -151.23837)
+
 [node name="CherryBlossom_1" parent="." unique_id=330951424 instance=ExtResource("6_sdfy2")]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -24.52895, 0.92132366, -24.380709)
 
@@ -293,8 +584,47 @@ transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -14.505674, 0.92132366, 67.61
 [node name="CherryBlossom_5" parent="." unique_id=1115294002 instance=ExtResource("6_sdfy2")]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 48.134895, 0.92132366, 67.5666)
 
-[node name="CherryBlossom_6" parent="." unique_id=1125180851 instance=ExtResource("6_sdfy2")]
-transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -79.06535, 0.92132366, -162.55199)
+[node name="Birch_15" parent="." unique_id=316608523 instance=ExtResource("11_mnshv")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 92.241585, 1.3571554, 66.11499)
+
+[node name="Birch_16" parent="." unique_id=457900141 instance=ExtResource("11_mnshv")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 29.784157, 1.3571554, 124.70847)
+
+[node name="Birch_17" parent="." unique_id=1625143754 instance=ExtResource("11_mnshv")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 84.09581, 1.3571554, 121.13788)
+
+[node name="TwistedTree_15" parent="." unique_id=1275880861 instance=ExtResource("4_qb2l5")]
+transform = Transform3D(2.01, 0, 0, 0, 2.01, 0, 0, 0, 2.01, 53.6603, 0.9049655, 98.672615)
+
+[node name="TwistedTree_16" parent="." unique_id=676451907 instance=ExtResource("4_qb2l5")]
+transform = Transform3D(2.01, 0, 0, 0, 2.01, 0, 0, 0, 2.01, 130.19344, 0.9049655, 110.36534)
+
+[node name="CherryBlossom_11" parent="." unique_id=1828093219 instance=ExtResource("6_sdfy2")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 103.7454, 0.92132354, 87.31467)
+
+[node name="CherryBlossom_12" parent="." unique_id=1716160513 instance=ExtResource("6_sdfy2")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 46.676117, 0.92132366, 142.42976)
+
+[node name="CherryBlossom_13" parent="." unique_id=833272125 instance=ExtResource("6_sdfy2")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 109.31669, 0.92132366, 142.38596)
+
+[node name="CherryBlossom_23" parent="." unique_id=222533420 instance=ExtResource("6_sdfy2")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 148.16101, 0.92132366, -44.38922)
+
+[node name="Birch_25" parent="." unique_id=125057488 instance=ExtResource("11_mnshv")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 92.04412, 1.3571554, -43.851425)
+
+[node name="TwistedTree_27" parent="." unique_id=2111529993 instance=ExtResource("4_qb2l5")]
+transform = Transform3D(2.01, 0, 0, 0, 2.01, 0, 0, 0, 2.01, 89.501305, 0.9049655, -0.45688057)
+
+[node name="CherryBlossom_25" parent="." unique_id=1175675374 instance=ExtResource("6_sdfy2")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 111.6937, 0.92132354, -77.67464)
+
+[node name="CherryBlossom_26" parent="." unique_id=606283816 instance=ExtResource("6_sdfy2")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 54.624428, 0.92132366, -22.559542)
+
+[node name="CherryBlossom_27" parent="." unique_id=1888828830 instance=ExtResource("6_sdfy2")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 117.26499, 0.92132366, -22.60335)
 
 [node name="CherryBlossom_7" parent="." unique_id=1061821438 instance=ExtResource("6_sdfy2")]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -11.972797, 0.92132354, -125.67598)
@@ -365,23 +695,14 @@ transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 9.0592575, 0.63714516, 49.000
 [node name="Flower_1_Group5" parent="." unique_id=2141381410 instance=ExtResource("8_yajlf")]
 transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -82.569885, 0.5621913, -131.0405)
 
-[node name="Flower_1_Group6" parent="." unique_id=1165634093 instance=ExtResource("8_yajlf")]
-transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -90.12282, 0.5621913, -160.58218)
-
 [node name="Flower_1_Group7" parent="." unique_id=1079245982 instance=ExtResource("8_yajlf")]
 transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -115.77046, 0.5621913, -110.23071)
-
-[node name="Flower_1_Group8" parent="." unique_id=1576871092 instance=ExtResource("8_yajlf")]
-transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -53.606606, 0.5621913, -157.79167)
 
 [node name="Flower_4_Group6" parent="." unique_id=1994598033 instance=ExtResource("9_j2q2a")]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -72.24142, 0.6139952, -129.81706)
 
 [node name="Flower_4_Group7" parent="." unique_id=1154652891 instance=ExtResource("9_j2q2a")]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -94.038345, 0.6139952, -146.8258)
-
-[node name="Flower_4_Group8" parent="." unique_id=1975593722 instance=ExtResource("9_j2q2a")]
-transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -115.65422, 0.6139952, -165.13971)
 
 [node name="Flower_4_Group9" parent="." unique_id=87096491 instance=ExtResource("9_j2q2a")]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -95.81817, 0.6139951, -103.73093)
@@ -400,36 +721,6 @@ transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -147.05603, 0.63714516, -140.
 
 [node name="Mushroom_RedCap8" parent="." unique_id=1697042150 instance=ExtResource("10_rje30")]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -68.59209, 0.63714516, -91.46879)
-
-[node name="Birch_5" parent="." unique_id=435450618 instance=ExtResource("11_mnshv")]
-transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 31.059793, 1.3571554, -8.704366)
-
-[node name="Birch_6" parent="." unique_id=2133149770 instance=ExtResource("11_mnshv")]
-transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -38.037567, 1.3571554, 6.0420084)
-
-[node name="Birch_7" parent="." unique_id=1406526033 instance=ExtResource("11_mnshv")]
-transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -48.35679, 1.3571554, -27.412933)
-
-[node name="Birch_8" parent="." unique_id=219136296 instance=ExtResource("11_mnshv")]
-transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -31.397636, 1.3571554, 49.889114)
-
-[node name="Birch_9" parent="." unique_id=102958352 instance=ExtResource("11_mnshv")]
-transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 22.914017, 1.3571554, 46.31852)
-
-[node name="Birch_10" parent="." unique_id=2108811220 instance=ExtResource("11_mnshv")]
-transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -158.30206, 1.3571554, -172.83032)
-
-[node name="Birch_11" parent="." unique_id=751327057 instance=ExtResource("11_mnshv")]
-transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -59.27959, 1.3571554, -118.9055)
-
-[node name="Birch_12" parent="." unique_id=1283447654 instance=ExtResource("11_mnshv")]
-transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -105.852234, 1.3571554, -14.5881195)
-
-[node name="Birch_13" parent="." unique_id=1119731811 instance=ExtResource("11_mnshv")]
-transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -101.154816, 1.3571554, -87.69629)
-
-[node name="Birch_14" parent="." unique_id=1324393126 instance=ExtResource("11_mnshv")]
-transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -29.96122, 1.3571554, -172.98795)
 
 [node name="Plant_7_Big" parent="." unique_id=101467280 instance=ExtResource("12_mlbg8")]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 12.5335865, 0.39937717, 4.9833527)
@@ -482,9 +773,6 @@ transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 21.726837, 0.674822, -8.18994
 [node name="Plant_7_Big5" parent="." unique_id=1572489811 instance=ExtResource("12_mlbg8")]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -94.48723, 0.39937717, -81.09292)
 
-[node name="Plant_7_Big6" parent="." unique_id=1552788782 instance=ExtResource("12_mlbg8")]
-transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -164.13187, 0.39937717, -84.83405)
-
 [node name="Plant_7_Big7" parent="." unique_id=1324567185 instance=ExtResource("12_mlbg8")]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -118.05132, 0.39937717, -98.66873)
 
@@ -503,17 +791,11 @@ transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -87.59323, 0.53319776, -77.51
 [node name="Plant_2_Big9" parent="." unique_id=1602881962 instance=ExtResource("14_vmh25")]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -115.50877, 0.53319776, -125.04506)
 
-[node name="Plant_2_Big10" parent="." unique_id=1166313747 instance=ExtResource("14_vmh25")]
-transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -150.69055, 0.53319776, -72.36658)
-
 [node name="Plant_2_Big11" parent="." unique_id=1606269294 instance=ExtResource("14_vmh25")]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -135.52979, 0.53319776, -75.50592)
 
 [node name="Plant_2_Big12" parent="." unique_id=867902097 instance=ExtResource("14_vmh25")]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -135.3697, 0.53319776, -46.780994)
-
-[node name="Plant_2_Big13" parent="." unique_id=1782686775 instance=ExtResource("14_vmh25")]
-transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -153.86295, 0.53319776, -93.22307)
 
 [node name="Plant_2_Big14" parent="." unique_id=910706287 instance=ExtResource("14_vmh25")]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -71.67113, 0.53319776, -53.849155)
@@ -521,11 +803,701 @@ transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -71.67113, 0.53319776, -53.84
 [node name="Plant_10" parent="." unique_id=459839841 instance=ExtResource("15_wr2o1")]
 transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -122.54763, 0.6748219, -82.721565)
 
-[node name="Plant_11" parent="." unique_id=276835403 instance=ExtResource("15_wr2o1")]
-transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -157.72256, 0.6748219, -79.90134)
-
 [node name="Plant_12" parent="." unique_id=2093851258 instance=ExtResource("15_wr2o1")]
 transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -85.293976, 0.674822, -94.26622)
+
+[node name="Fern_7" parent="." unique_id=36358440 instance=ExtResource("7_ago6t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -19.459332, 0.7474702, 96.19739)
+
+[node name="Fern_8" parent="." unique_id=1855123882 instance=ExtResource("7_ago6t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -84.93744, 0.7474702, 144.87575)
+
+[node name="Fern_9" parent="." unique_id=627132710 instance=ExtResource("7_ago6t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -43.592022, 0.7474702, 126.01481)
+
+[node name="Flower_1_Group9" parent="." unique_id=281005065 instance=ExtResource("8_yajlf")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -20.26902, 0.5621913, 135.50003)
+
+[node name="Flower_1_Group10" parent="." unique_id=856927785 instance=ExtResource("8_yajlf")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -27.821949, 0.5621913, 105.95834)
+
+[node name="Flower_1_Group12" parent="." unique_id=1423832572 instance=ExtResource("8_yajlf")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 8.694262, 0.5621913, 108.748856)
+
+[node name="Flower_4_Group11" parent="." unique_id=489324491 instance=ExtResource("9_j2q2a")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -18.966463, 0.6139952, 121.73959)
+
+[node name="Flower_4_Group12" parent="." unique_id=62580494 instance=ExtResource("9_j2q2a")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -31.737473, 0.6139952, 119.71473)
+
+[node name="Flower_4_Group13" parent="." unique_id=1761523332 instance=ExtResource("9_j2q2a")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -53.353355, 0.6139952, 101.40081)
+
+[node name="Flower_4_Group15" parent="." unique_id=617602619 instance=ExtResource("9_j2q2a")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -78.419586, 0.6139952, 134.63919)
+
+[node name="Mushroom_RedCap10" parent="." unique_id=1318226857 instance=ExtResource("10_rje30")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -53.154896, 0.63714516, 146.61713)
+
+[node name="Mushroom_RedCap11" parent="." unique_id=957419565 instance=ExtResource("10_rje30")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -84.75517, 0.63714516, 126.22496)
+
+[node name="Flower_1_Group13" parent="." unique_id=639773549 instance=ExtResource("8_yajlf")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -97.920364, 0.5621913, -4.9694366)
+
+[node name="Flower_1_Group14" parent="." unique_id=1800974991 instance=ExtResource("8_yajlf")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -105.4733, 0.5621913, -34.511124)
+
+[node name="Flower_1_Group15" parent="." unique_id=196976853 instance=ExtResource("8_yajlf")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -131.12094, 0.5621913, 15.840347)
+
+[node name="Flower_1_Group16" parent="." unique_id=483801941 instance=ExtResource("8_yajlf")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -68.95708, 0.5621913, -31.720612)
+
+[node name="Flower_4_Group16" parent="." unique_id=935374696 instance=ExtResource("9_j2q2a")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -87.59189, 0.6139952, -3.7460022)
+
+[node name="Flower_4_Group17" parent="." unique_id=97079934 instance=ExtResource("9_j2q2a")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -109.388824, 0.6139952, -20.754745)
+
+[node name="Flower_4_Group18" parent="." unique_id=2033706018 instance=ExtResource("9_j2q2a")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -131.0047, 0.6139952, -39.06865)
+
+[node name="Flower_4_Group19" parent="." unique_id=1996821812 instance=ExtResource("9_j2q2a")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -111.16864, 0.6139951, 22.340134)
+
+[node name="Mushroom_RedCap13" parent="." unique_id=2138229731 instance=ExtResource("10_rje30")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -90.44377, 0.63714516, -17.499557)
+
+[node name="Mushroom_RedCap14" parent="." unique_id=1423152534 instance=ExtResource("10_rje30")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -130.80624, 0.63714516, 6.1476593)
+
+[node name="Mushroom_RedCap16" parent="." unique_id=1564624059 instance=ExtResource("10_rje30")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -83.942566, 0.63714516, 34.602272)
+
+[node name="Plant_7_Big10" parent="." unique_id=573041719 instance=ExtResource("12_mlbg8")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -72.46153, 0.39937717, 127.31328)
+
+[node name="Plant_7_Big11" parent="." unique_id=139230845 instance=ExtResource("12_mlbg8")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -26.380983, 0.39937717, 113.4786)
+
+[node name="Plant_7_Big12" parent="." unique_id=1551389822 instance=ExtResource("12_mlbg8")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -53.528133, 0.39937717, 111.62331)
+
+[node name="Fern_16" parent="." unique_id=419771126 instance=ExtResource("7_ago6t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 87.307945, 0.7474702, -105.07823)
+
+[node name="Fern_17" parent="." unique_id=1554960853 instance=ExtResource("7_ago6t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 72.17561, 0.7474702, -131.4791)
+
+[node name="Fern_18" parent="." unique_id=1032891898 instance=ExtResource("7_ago6t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.697502, 0.7474702, -82.800735)
+
+[node name="Fern_19" parent="." unique_id=1684048881 instance=ExtResource("7_ago6t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 48.04292, 0.7474702, -101.661674)
+
+[node name="Fern_20" parent="." unique_id=1935952058 instance=ExtResource("7_ago6t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 68.07548, 0.7474702, -58.5681)
+
+[node name="Flower_1_Group25" parent="." unique_id=363448149 instance=ExtResource("8_yajlf")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 71.36592, 0.5621913, -92.17645)
+
+[node name="Flower_1_Group26" parent="." unique_id=30290076 instance=ExtResource("8_yajlf")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 63.812992, 0.5621913, -121.71814)
+
+[node name="Flower_1_Group27" parent="." unique_id=501554575 instance=ExtResource("8_yajlf")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 38.165344, 0.5621913, -71.36667)
+
+[node name="Flower_1_Group28" parent="." unique_id=136108654 instance=ExtResource("8_yajlf")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 100.3292, 0.5621913, -118.92763)
+
+[node name="Flower_4_Group31" parent="." unique_id=1333347475 instance=ExtResource("9_j2q2a")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 81.69439, 0.6139952, -90.95302)
+
+[node name="Flower_4_Group32" parent="." unique_id=476149804 instance=ExtResource("9_j2q2a")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 59.89747, 0.6139952, -107.961754)
+
+[node name="Flower_4_Group33" parent="." unique_id=1694505554 instance=ExtResource("9_j2q2a")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 38.281586, 0.6139952, -126.27567)
+
+[node name="Flower_4_Group34" parent="." unique_id=374032155 instance=ExtResource("9_j2q2a")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 58.117645, 0.6139951, -64.86688)
+
+[node name="Flower_4_Group35" parent="." unique_id=1589314400 instance=ExtResource("9_j2q2a")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 13.215355, 0.6139952, -93.03729)
+
+[node name="Mushroom_RedCap25" parent="." unique_id=2048085064 instance=ExtResource("10_rje30")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 78.84252, 0.63714516, -104.70657)
+
+[node name="Mushroom_RedCap26" parent="." unique_id=2003750817 instance=ExtResource("10_rje30")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 38.480045, 0.63714516, -81.05936)
+
+[node name="Mushroom_RedCap27" parent="." unique_id=731271389 instance=ExtResource("10_rje30")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 6.8797684, 0.63714516, -101.45152)
+
+[node name="Mushroom_RedCap28" parent="." unique_id=2136505047 instance=ExtResource("10_rje30")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 85.34372, 0.63714516, -52.604736)
+
+[node name="Plant_7_Big25" parent="." unique_id=2037632168 instance=ExtResource("12_mlbg8")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 88.818054, 0.39937717, -96.62207)
+
+[node name="Plant_7_Big26" parent="." unique_id=1563303781 instance=ExtResource("12_mlbg8")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 19.173409, 0.39937717, -100.363205)
+
+[node name="Plant_7_Big27" parent="." unique_id=1234406869 instance=ExtResource("12_mlbg8")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 65.25396, 0.39937717, -114.19788)
+
+[node name="Fern_21" parent="." unique_id=76892143 instance=ExtResource("7_ago6t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 41.136097, 0.7474702, -41.24796)
+
+[node name="Fern_22" parent="." unique_id=339861493 instance=ExtResource("7_ago6t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 26.003765, 0.7474702, -67.64882)
+
+[node name="Fern_23" parent="." unique_id=420401086 instance=ExtResource("7_ago6t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.8710709, 0.7474702, -37.8314)
+
+[node name="Flower_1_Group29" parent="." unique_id=1706644017 instance=ExtResource("8_yajlf")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 25.194073, 0.5621913, -28.34618)
+
+[node name="Flower_1_Group30" parent="." unique_id=509632588 instance=ExtResource("8_yajlf")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 17.641144, 0.5621913, -57.887867)
+
+[node name="Flower_1_Group32" parent="." unique_id=413036928 instance=ExtResource("8_yajlf")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 54.157352, 0.5621913, -55.097355)
+
+[node name="Flower_4_Group36" parent="." unique_id=345516476 instance=ExtResource("9_j2q2a")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 35.52254, 0.6139952, -27.122746)
+
+[node name="Flower_4_Group37" parent="." unique_id=1744037496 instance=ExtResource("9_j2q2a")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 13.72562, 0.6139952, -44.13148)
+
+[node name="Mushroom_RedCap29" parent="." unique_id=194203601 instance=ExtResource("10_rje30")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 32.670673, 0.63714516, -40.8763)
+
+[node name="Plant_7_Big29" parent="." unique_id=1961802237 instance=ExtResource("12_mlbg8")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 42.646206, 0.39937717, -32.791798)
+
+[node name="Plant_7_Big30" parent="." unique_id=1902111371 instance=ExtResource("12_mlbg8")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 19.082111, 0.39937717, -50.36761)
+
+[node name="Plant_7_Big28" parent="." unique_id=545759427 instance=ExtResource("12_mlbg8")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 38.106808, 0.39937717, -116.05318)
+
+[node name="Plant_13" parent="." unique_id=1847712615 instance=ExtResource("13_55p0u")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -12.485894, 0.52283895, 124.059494)
+
+[node name="Plant_14" parent="." unique_id=474993106 instance=ExtResource("13_55p0u")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -36.22064, 0.52283895, 141.25436)
+
+[node name="Plant_2_Big15" parent="." unique_id=441261041 instance=ExtResource("14_vmh25")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 4.0771103, 0.53319776, 134.62971)
+
+[node name="Plant_2_Big16" parent="." unique_id=1197141143 instance=ExtResource("14_vmh25")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -23.838432, 0.53319776, 87.10227)
+
+[node name="Plant_2_Big17" parent="." unique_id=1198408028 instance=ExtResource("14_vmh25")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -59.020214, 0.53319776, 139.78076)
+
+[node name="Plant_2_Big18" parent="." unique_id=345975495 instance=ExtResource("14_vmh25")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -43.859455, 0.53319776, 136.6414)
+
+[node name="Plant_2_Big20" parent="." unique_id=895622469 instance=ExtResource("14_vmh25")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -62.19261, 0.53319776, 118.92426)
+
+[node name="Plant_15" parent="." unique_id=430063973 instance=ExtResource("15_wr2o1")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -30.877296, 0.6748219, 129.42577)
+
+[node name="Plant_16" parent="." unique_id=1750482202 instance=ExtResource("15_wr2o1")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -66.05223, 0.6748219, 132.246)
+
+[node name="Plant_17" parent="." unique_id=1580023418 instance=ExtResource("15_wr2o1")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 6.376362, 0.674822, 117.88111)
+
+[node name="Plant_7_Big13" parent="." unique_id=920669359 instance=ExtResource("12_mlbg8")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -109.83771, 0.39937717, 44.97814)
+
+[node name="Plant_7_Big15" parent="." unique_id=845304629 instance=ExtResource("12_mlbg8")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -133.4018, 0.39937717, 27.402328)
+
+[node name="Plant_18" parent="." unique_id=1014543888 instance=ExtResource("13_55p0u")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -110.48079, 0.52283895, 52.967087)
+
+[node name="Plant_19" parent="." unique_id=1974923415 instance=ExtResource("13_55p0u")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -143.24146, 0.52283895, 55.1781)
+
+[node name="Plant_2_Big22" parent="." unique_id=129597666 instance=ExtResource("14_vmh25")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -102.94371, 0.53319776, 48.553436)
+
+[node name="Plant_2_Big23" parent="." unique_id=502443720 instance=ExtResource("14_vmh25")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -130.85925, 0.53319776, 1.026001)
+
+[node name="Fern_11" parent="." unique_id=1974986657 instance=ExtResource("7_ago6t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 124.16397, 0.7474702, -28.900162)
+
+[node name="Fern_24" parent="." unique_id=1458451144 instance=ExtResource("7_ago6t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 77.371376, 0.7474702, 73.23452)
+
+[node name="Flower_2_Group31" parent="." unique_id=1758698543 instance=ExtResource("3_gc0xh")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -140.69185, 0.55138093, 9.960497)
+
+[node name="Flower_3_Group61" parent="." unique_id=1050399386 instance=ExtResource("2_2vcl1")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -101.09916, 0.60373574, 110.71042)
+
+[node name="Flower_3_Group62" parent="." unique_id=495288871 instance=ExtResource("2_2vcl1")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -75.63139, 0.60373574, 34.0123)
+
+[node name="Flower_2_Group32" parent="." unique_id=1411996655 instance=ExtResource("3_gc0xh")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -111.74272, 0.5513657, 107.90642)
+
+[node name="Flower_2_Group34" parent="." unique_id=1550708257 instance=ExtResource("3_gc0xh")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -65.204575, 0.5513657, 119.20561)
+
+[node name="Flower_2_Group35" parent="." unique_id=1211640905 instance=ExtResource("3_gc0xh")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -133.44113, 0.5513657, 76.461945)
+
+[node name="Flower_2_Group37" parent="." unique_id=1907472710 instance=ExtResource("3_gc0xh")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -26.916595, 0.55138093, 95.563675)
+
+[node name="Flower_2_Group38" parent="." unique_id=1413328263 instance=ExtResource("3_gc0xh")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -103.201805, 0.55138093, 89.64547)
+
+[node name="Flower_2_Group39" parent="." unique_id=387098505 instance=ExtResource("3_gc0xh")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -48.615005, 0.55138093, 64.1192)
+
+[node name="Flower_2_Group40" parent="." unique_id=1002956144 instance=ExtResource("3_gc0xh")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -89.54468, 0.55138093, 52.73529)
+
+[node name="CherryBlossom_14" parent="." unique_id=1687627218 instance=ExtResource("6_sdfy2")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -140.90506, 0.92132366, 48.96798)
+
+[node name="Birch_18" parent="." unique_id=408305073 instance=ExtResource("11_mnshv")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -96.79838, 1.3571554, 47.516373)
+
+[node name="Birch_29" parent="." unique_id=183240916 instance=ExtResource("11_mnshv")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -18.369415, 1.3571554, 112.79853)
+
+[node name="Birch_20" parent="." unique_id=175005829 instance=ExtResource("11_mnshv")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -104.94415, 1.3571554, 102.53926)
+
+[node name="TwistedTree_19" parent="." unique_id=1420683814 instance=ExtResource("4_qb2l5")]
+transform = Transform3D(2.01, 0, 0, 0, 2.01, 0, 0, 0, 2.01, -135.37967, 0.9049655, 80.074)
+
+[node name="TwistedTree_20" parent="." unique_id=1961281515 instance=ExtResource("4_qb2l5")]
+transform = Transform3D(2.01, 0, 0, 0, 2.01, 0, 0, 0, 2.01, -58.846527, 0.9049655, 91.76672)
+
+[node name="TwistedTree_21" parent="." unique_id=154337059 instance=ExtResource("4_qb2l5")]
+transform = Transform3D(2.01, 0, 0, 0, 2.01, 0, 0, 0, 2.01, -107.48697, 0.9049655, 145.9338)
+
+[node name="CherryBlossom_15" parent="." unique_id=1409311323 instance=ExtResource("6_sdfy2")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -85.29456, 0.92132354, 68.71605)
+
+[node name="CherryBlossom_16" parent="." unique_id=1356361119 instance=ExtResource("6_sdfy2")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -142.36385, 0.92132366, 123.83115)
+
+[node name="CherryBlossom_17" parent="." unique_id=9372082 instance=ExtResource("6_sdfy2")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -79.723274, 0.92132366, 123.78734)
+
+[node name="Fern_25" parent="." unique_id=1440006148 instance=ExtResource("7_ago6t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -111.66859, 0.7474702, 54.635902)
+
+[node name="Flower_2_Group41" parent="." unique_id=1643777612 instance=ExtResource("3_gc0xh")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 152.06664, 0.55138093, -33.415276)
+
+[node name="Flower_2_Group43" parent="." unique_id=312548394 instance=ExtResource("3_gc0xh")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 104.73056, 0.5513657, 58.612434)
+
+[node name="Flower_2_Group46" parent="." unique_id=655138986 instance=ExtResource("3_gc0xh")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 118.38768, 0.5513657, 21.702255)
+
+[node name="TwistedTree_22" parent="." unique_id=694981241 instance=ExtResource("4_qb2l5")]
+transform = Transform3D(2.01, 0, 0, 0, 2.01, 0, 0, 0, 2.01, 124.08972, 0.9049655, 27.738678)
+
+[node name="CherryBlossom_18" parent="." unique_id=1036226815 instance=ExtResource("6_sdfy2")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 151.85342, 0.92132366, 5.592209)
+
+[node name="Birch_22" parent="." unique_id=382487573 instance=ExtResource("11_mnshv")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 133.50269, 1.3571554, 62.734085)
+
+[node name="CherryBlossom_20" parent="." unique_id=993505151 instance=ExtResource("6_sdfy2")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 150.39464, 0.92132366, 80.455376)
+
+[node name="Plant_2_Big41" parent="." unique_id=1182732863 instance=ExtResource("14_vmh25")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 139.0682, 0.53319776, -29.747272)
+
+[node name="Flower_1_Group34" parent="." unique_id=1958600397 instance=ExtResource("8_yajlf")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 112.41278, 0.5621913, 46.774467)
+
+[node name="Flower_4_Group41" parent="." unique_id=20524065 instance=ExtResource("9_j2q2a")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 93.77797, 0.6139952, 74.74908)
+
+[node name="Mushroom_RedCap34" parent="." unique_id=1924047737 instance=ExtResource("10_rje30")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 97.42731, 0.63714516, 113.09736)
+
+[node name="Plant_7_Big32" parent="." unique_id=811555813 instance=ExtResource("12_mlbg8")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 100.90163, 0.39937717, 69.080025)
+
+[node name="Plant_32" parent="." unique_id=436951499 instance=ExtResource("13_55p0u")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 100.258545, 0.52283895, 77.06898)
+
+[node name="Plant_2_Big42" parent="." unique_id=2121337587 instance=ExtResource("14_vmh25")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 107.79562, 0.53319776, 72.65533)
+
+[node name="Plant_2_Big43" parent="." unique_id=1615120901 instance=ExtResource("14_vmh25")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 123.71774, 0.53319776, 96.323784)
+
+[node name="Plant_33" parent="." unique_id=1407314326 instance=ExtResource("15_wr2o1")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 110.09488, 0.674822, 55.906723)
+
+[node name="Flower_2_Group60" parent="." unique_id=591334439 instance=ExtResource("3_gc0xh")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 107.47125, 0.55138093, -125.476105)
+
+[node name="Flower_2_Group68" parent="." unique_id=1790444582 instance=ExtResource("3_gc0xh")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 148.06206, 0.5513657, -143.66327)
+
+[node name="TwistedTree_35" parent="." unique_id=946952434 instance=ExtResource("4_qb2l5")]
+transform = Transform3D(2.01, 0, 0, 0, 2.01, 0, 0, 0, 2.01, 152.31781, 0.9049655, -105.63589)
+
+[node name="CherryBlossom_33" parent="." unique_id=663384546 instance=ExtResource("6_sdfy2")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 117.44093, 0.92132366, -127.73855)
+
+[node name="Fern_12" parent="." unique_id=487321708 instance=ExtResource("7_ago6t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 109.03163, 0.7474702, -55.301025)
+
+[node name="Fern_13" parent="." unique_id=1423572092 instance=ExtResource("7_ago6t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 43.553528, 0.7474702, -6.6226654)
+
+[node name="Fern_14" parent="." unique_id=494846896 instance=ExtResource("7_ago6t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 84.89894, 0.7474702, -25.483604)
+
+[node name="Fern_15" parent="." unique_id=1161105807 instance=ExtResource("7_ago6t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 104.9315, 0.7474702, 17.60997)
+
+[node name="Flower_1_Group17" parent="." unique_id=1037086649 instance=ExtResource("8_yajlf")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 108.22195, 0.5621913, -15.998383)
+
+[node name="Flower_1_Group18" parent="." unique_id=837716352 instance=ExtResource("8_yajlf")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 100.66902, 0.5621913, -45.54007)
+
+[node name="Flower_1_Group19" parent="." unique_id=1555434825 instance=ExtResource("8_yajlf")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 75.02137, 0.5621913, 4.8114014)
+
+[node name="Flower_1_Group20" parent="." unique_id=1365466913 instance=ExtResource("8_yajlf")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 137.18523, 0.5621913, -42.749557)
+
+[node name="Flower_4_Group21" parent="." unique_id=410261660 instance=ExtResource("9_j2q2a")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 118.550415, 0.6139952, -14.774948)
+
+[node name="Flower_4_Group22" parent="." unique_id=1291743662 instance=ExtResource("9_j2q2a")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 96.753494, 0.6139952, -31.783684)
+
+[node name="Flower_4_Group23" parent="." unique_id=1077918749 instance=ExtResource("9_j2q2a")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 75.13761, 0.6139952, -50.097603)
+
+[node name="Flower_4_Group24" parent="." unique_id=1769234605 instance=ExtResource("9_j2q2a")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 94.97367, 0.6139951, 11.311188)
+
+[node name="Flower_4_Group25" parent="." unique_id=301144521 instance=ExtResource("9_j2q2a")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 50.07138, 0.6139952, -16.859222)
+
+[node name="Mushroom_RedCap17" parent="." unique_id=300015065 instance=ExtResource("10_rje30")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 115.69855, 0.63714516, -28.528503)
+
+[node name="Mushroom_RedCap18" parent="." unique_id=1523497213 instance=ExtResource("10_rje30")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 75.336075, 0.63714516, -4.8812866)
+
+[node name="Mushroom_RedCap19" parent="." unique_id=810070045 instance=ExtResource("10_rje30")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 43.735794, 0.63714516, -25.273453)
+
+[node name="Mushroom_RedCap20" parent="." unique_id=378437716 instance=ExtResource("10_rje30")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 122.19975, 0.63714516, 23.573334)
+
+[node name="Flower_1_Group23" parent="." unique_id=495154289 instance=ExtResource("8_yajlf")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -2.6299744, 0.5621913, -135.65807)
+
+[node name="Flower_4_Group29" parent="." unique_id=690218875 instance=ExtResource("9_j2q2a")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 17.322327, 0.6139951, -129.15828)
+
+[node name="Mushroom_RedCap22" parent="." unique_id=1500424731 instance=ExtResource("10_rje30")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -2.315277, 0.63714516, -145.35075)
+
+[node name="Mushroom_RedCap24" parent="." unique_id=805357634 instance=ExtResource("10_rje30")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 44.5484, 0.63714516, -116.89614)
+
+[node name="Plant_7_Big17" parent="." unique_id=1136292284 instance=ExtResource("12_mlbg8")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 125.67408, 0.39937717, -20.444)
+
+[node name="Plant_7_Big18" parent="." unique_id=1725031948 instance=ExtResource("12_mlbg8")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 56.029434, 0.39937717, -24.185135)
+
+[node name="Plant_7_Big19" parent="." unique_id=1670727767 instance=ExtResource("12_mlbg8")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 102.109985, 0.39937717, -38.019814)
+
+[node name="Plant_7_Big20" parent="." unique_id=1122256958 instance=ExtResource("12_mlbg8")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 74.96283, 0.39937717, -39.875107)
+
+[node name="Plant_23" parent="." unique_id=629719381 instance=ExtResource("13_55p0u")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 125.03098, 0.52283895, -12.455048)
+
+[node name="Plant_24" parent="." unique_id=1466247837 instance=ExtResource("13_55p0u")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 92.270325, 0.52283895, -10.244049)
+
+[node name="Plant_2_Big29" parent="." unique_id=1304971700 instance=ExtResource("14_vmh25")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 132.56808, 0.53319776, -16.868698)
+
+[node name="Plant_2_Big30" parent="." unique_id=1562548531 instance=ExtResource("14_vmh25")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 104.652534, 0.53319776, -64.39614)
+
+[node name="Plant_2_Big31" parent="." unique_id=1817586427 instance=ExtResource("14_vmh25")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 69.47075, 0.53319776, -11.717651)
+
+[node name="Plant_2_Big32" parent="." unique_id=1752088716 instance=ExtResource("14_vmh25")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 84.631516, 0.53319776, -14.85701)
+
+[node name="Plant_2_Big33" parent="." unique_id=955258017 instance=ExtResource("14_vmh25")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 84.791595, 0.53319776, 13.86792)
+
+[node name="Flower_2_Group18" parent="." unique_id=908126124 instance=ExtResource("3_gc0xh")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -62.10873, 0.55138093, 147.34691)
+
+[node name="TwistedTree_28" parent="." unique_id=1915614790 instance=ExtResource("4_qb2l5")]
+transform = Transform3D(2.01, 0, 0, 0, 2.01, 0, 0, 0, 2.01, -41.445206, 0.9049655, 154.33377)
+
+[node name="Flower_2_Group52" parent="." unique_id=17743694 instance=ExtResource("3_gc0xh")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 7.930832, 0.5513657, 140.49005)
+
+[node name="TwistedTree_29" parent="." unique_id=1791708258 instance=ExtResource("4_qb2l5")]
+transform = Transform3D(2.01, 0, 0, 0, 2.01, 0, 0, 0, 2.01, 13.632874, 0.9049655, 146.52647)
+
+[node name="Fern_33" parent="." unique_id=636258125 instance=ExtResource("7_ago6t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.551258, 0.7474702, 121.413895)
+
+[node name="Flower_1_Group40" parent="." unique_id=1089476505 instance=ExtResource("8_yajlf")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -35.43548, 0.5621913, 123.5992)
+
+[node name="Mushroom_RedCap41" parent="." unique_id=1133056668 instance=ExtResource("10_rje30")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -35.120773, 0.63714516, 113.90651)
+
+[node name="Mushroom_RedCap42" parent="." unique_id=1219120713 instance=ExtResource("10_rje30")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 11.742905, 0.63714516, 142.36113)
+
+[node name="Plant_2_Big52" parent="." unique_id=1526606521 instance=ExtResource("14_vmh25")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -40.9861, 0.53319776, 107.070145)
+
+[node name="Plant_2_Big53" parent="." unique_id=2090019664 instance=ExtResource("14_vmh25")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -25.665253, 0.53319776, 132.65572)
+
+[node name="Plant_2_Big34" parent="." unique_id=1241659502 instance=ExtResource("14_vmh25")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 66.298355, 0.53319776, -32.57415)
+
+[node name="Plant_2_Big35" parent="." unique_id=491710137 instance=ExtResource("14_vmh25")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 148.49017, 0.53319776, 6.799759)
+
+[node name="Plant_25" parent="." unique_id=1846113657 instance=ExtResource("15_wr2o1")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 97.61367, 0.6748219, -22.072647)
+
+[node name="Plant_26" parent="." unique_id=1832000636 instance=ExtResource("15_wr2o1")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 62.438736, 0.6748219, -19.25241)
+
+[node name="Mushroom_RedCap35" parent="." unique_id=483384829 instance=ExtResource("10_rje30")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 133.85963, 0.63714516, 129.21379)
+
+[node name="Flower_1_Group36" parent="." unique_id=2028955010 instance=ExtResource("8_yajlf")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 149.18494, 0.5621913, 136.27846)
+
+[node name="Flower_4_Group44" parent="." unique_id=2085493957 instance=ExtResource("9_j2q2a")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 123.65353, 0.6139952, 131.72092)
+
+[node name="Plant_7_Big35" parent="." unique_id=1740588904 instance=ExtResource("12_mlbg8")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 150.6259, 0.39937717, 143.7987)
+
+[node name="Plant_7_Big36" parent="." unique_id=283526858 instance=ExtResource("12_mlbg8")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 123.478745, 0.39937717, 141.94342)
+
+[node name="Plant_2_Big47" parent="." unique_id=1316548963 instance=ExtResource("14_vmh25")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 114.81427, 0.53319776, 149.24438)
+
+[node name="Rock_Medium_58" parent="." unique_id=1288748220 instance=ExtResource("5_i01nk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 51.74417, 1.016668, -151.2257)
+
+[node name="Rock_Medium_61" parent="." unique_id=1794326340 instance=ExtResource("5_i01nk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 86.04779, 1.016668, -131.12566)
+
+[node name="Rock_Medium_62" parent="." unique_id=2102309065 instance=ExtResource("5_i01nk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 68.132324, 1.016668, -102.04332)
+
+[node name="Rock_Medium_64" parent="." unique_id=557165607 instance=ExtResource("5_i01nk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.9242554, 1.016668, -119.3445)
+
+[node name="TwistedTree_37" parent="." unique_id=1365005140 instance=ExtResource("4_qb2l5")]
+transform = Transform3D(2.01, 0, 0, 0, 2.01, 0, 0, 0, 2.01, 69.11406, 0.9049655, -147.66344)
+
+[node name="Fern_37" parent="." unique_id=864924112 instance=ExtResource("7_ago6t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 42.057293, 0.7474702, -138.0402)
+
+[node name="Mushroom_RedCap44" parent="." unique_id=272009815 instance=ExtResource("10_rje30")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 33.591866, 0.63714516, -137.66855)
+
+[node name="Mushroom_RedCap45" parent="." unique_id=2015619048 instance=ExtResource("10_rje30")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -18.730152, 0.63714516, -137.12411)
+
+[node name="Plant_7_Big46" parent="." unique_id=335951732 instance=ExtResource("12_mlbg8")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 43.567398, 0.39937717, -129.58405)
+
+[node name="Flower_3_Group71" parent="." unique_id=216687884 instance=ExtResource("2_2vcl1")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -9.487213, 0.60373574, -140.79715)
+
+[node name="Flower_2_Group74" parent="." unique_id=986323338 instance=ExtResource("3_gc0xh")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -18.165222, 0.5513657, -134.79562)
+
+[node name="Flower_1_Group41" parent="." unique_id=49075284 instance=ExtResource("8_yajlf")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -10.483002, 0.5621913, -146.6336)
+
+[node name="Plant_44" parent="." unique_id=1412184212 instance=ExtResource("15_wr2o1")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -12.800903, 0.674822, -137.50134)
+
+[node name="Flower_4_Group51" parent="." unique_id=1035015481 instance=ExtResource("9_j2q2a")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 30.901112, 0.6139951, -130.53947)
+
+[node name="Mushroom_RedCap47" parent="." unique_id=597097016 instance=ExtResource("10_rje30")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 111.413055, 0.63714516, -135.25862)
+
+[node name="Plant_2_Big65" parent="." unique_id=99856906 instance=ExtResource("14_vmh25")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 105.54773, 0.53319776, -142.09499)
+
+[node name="Plant_45" parent="." unique_id=977731279 instance=ExtResource("15_wr2o1")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 98.51572, 0.6748219, -149.62975)
+
+[node name="Mushroom_RedCap38" parent="." unique_id=177514128 instance=ExtResource("10_rje30")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 131.93396, 0.63714516, -117.49609)
+
+[node name="Fern_32" parent="." unique_id=1196556348 instance=ExtResource("7_ago6t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 131.48918, 0.7474702, -90.374954)
+
+[node name="Flower_1_Group38" parent="." unique_id=1556682653 instance=ExtResource("8_yajlf")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 147.25926, 0.5621913, -110.43143)
+
+[node name="Flower_4_Group46" parent="." unique_id=820158086 instance=ExtResource("9_j2q2a")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 143.34373, 0.6139952, -96.67503)
+
+[node name="Flower_4_Group47" parent="." unique_id=1422928339 instance=ExtResource("9_j2q2a")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 121.72785, 0.6139952, -114.98897)
+
+[node name="Mushroom_RedCap40" parent="." unique_id=1441179774 instance=ExtResource("10_rje30")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 121.926315, 0.63714516, -69.772644)
+
+[node name="Plant_7_Big38" parent="." unique_id=772119284 instance=ExtResource("12_mlbg8")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 102.619675, 0.39937717, -89.07649)
+
+[node name="Plant_7_Big39" parent="." unique_id=1119507547 instance=ExtResource("12_mlbg8")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 148.70023, 0.39937717, -102.91118)
+
+[node name="Plant_7_Big40" parent="." unique_id=112215411 instance=ExtResource("12_mlbg8")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 121.55307, 0.39937717, -104.766464)
+
+[node name="Plant_37" parent="." unique_id=1644296234 instance=ExtResource("13_55p0u")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 138.86057, 0.52283895, -75.13541)
+
+[node name="Plant_2_Big48" parent="." unique_id=187359694 instance=ExtResource("14_vmh25")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 151.24278, 0.53319776, -129.2875)
+
+[node name="Plant_2_Big49" parent="." unique_id=461908493 instance=ExtResource("14_vmh25")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 116.06099, 0.53319776, -76.60901)
+
+[node name="Plant_2_Big50" parent="." unique_id=1369848856 instance=ExtResource("14_vmh25")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 131.22176, 0.53319776, -79.74837)
+
+[node name="Plant_2_Big51" parent="." unique_id=293007221 instance=ExtResource("14_vmh25")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 112.888596, 0.53319776, -97.4655)
+
+[node name="Plant_38" parent="." unique_id=1056913507 instance=ExtResource("15_wr2o1")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 144.2039, 0.6748219, -86.964005)
+
+[node name="Plant_39" parent="." unique_id=1554373209 instance=ExtResource("15_wr2o1")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 109.02898, 0.6748219, -84.14377)
+
+[node name="Plant_27" parent="." unique_id=1686887318 instance=ExtResource("15_wr2o1")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 134.86732, 0.674822, -33.617302)
+
+[node name="Plant_7_Big21" parent="." unique_id=22324972 instance=ExtResource("12_mlbg8")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 18.65326, 0.39937717, -106.52027)
+
+[node name="Plant_7_Big22" parent="." unique_id=1840822625 instance=ExtResource("12_mlbg8")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -50.99138, 0.39937717, -110.261406)
+
+[node name="Plant_7_Big23" parent="." unique_id=911259341 instance=ExtResource("12_mlbg8")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -4.9108276, 0.39937717, -124.096085)
+
+[node name="Plant_7_Big24" parent="." unique_id=935438477 instance=ExtResource("12_mlbg8")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -32.057983, 0.39937717, -125.951385)
+
+[node name="Plant_28" parent="." unique_id=1372695801 instance=ExtResource("13_55p0u")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 18.010178, 0.52283895, -98.53133)
+
+[node name="Plant_29" parent="." unique_id=697468120 instance=ExtResource("13_55p0u")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -14.750488, 0.52283895, -96.32031)
+
+[node name="Plant_2_Big36" parent="." unique_id=313115861 instance=ExtResource("14_vmh25")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 25.547256, 0.53319776, -102.94498)
+
+[node name="Plant_2_Big28" parent="." unique_id=1738874672 instance=ExtResource("14_vmh25")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -87.02161, 0.53319776, 72.22191)
+
+[node name="Plant_20" parent="." unique_id=427672918 instance=ExtResource("15_wr2o1")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -137.8981, 0.6748219, 43.349495)
+
+[node name="Flower_3_Group67" parent="." unique_id=660517066 instance=ExtResource("2_2vcl1")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -123.78013, 0.60373574, -38.357407)
+
+[node name="Flower_4_Group49" parent="." unique_id=1296414389 instance=ExtResource("9_j2q2a")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -120.77457, 0.6139952, -33.026924)
+
+[node name="Flower_4_Group50" parent="." unique_id=1551396105 instance=ExtResource("9_j2q2a")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -145.84079, 0.6139952, 0.2114563)
+
+[node name="Plant_7_Big41" parent="." unique_id=818090745 instance=ExtResource("12_mlbg8")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -139.88275, 0.39937717, -7.114456)
+
+[node name="Plant_7_Big42" parent="." unique_id=285076500 instance=ExtResource("12_mlbg8")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -120.94934, 0.39937717, -22.804428)
+
+[node name="Plant_2_Big54" parent="." unique_id=882438085 instance=ExtResource("14_vmh25")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -126.44142, 0.53319776, 5.3530273)
+
+[node name="Plant_2_Big55" parent="." unique_id=1980663459 instance=ExtResource("14_vmh25")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -129.61383, 0.53319776, -15.503471)
+
+[node name="Plant_41" parent="." unique_id=1492378135 instance=ExtResource("15_wr2o1")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -133.47345, 0.6748219, -2.1817322)
+
+[node name="Flower_2_Group61" parent="." unique_id=1182541826 instance=ExtResource("3_gc0xh")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -132.6258, 0.5513657, -15.222122)
+
+[node name="Flower_2_Group65" parent="." unique_id=395787557 instance=ExtResource("3_gc0xh")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -116.03622, 0.55138093, -70.30853)
+
+[node name="TwistedTree_30" parent="." unique_id=608660830 instance=ExtResource("4_qb2l5")]
+transform = Transform3D(2.01, 0, 0, 0, 2.01, 0, 0, 0, 2.01, -95.6355, 0.9049655, 20.421455)
+
+[node name="TwistedTree_32" parent="." unique_id=507499539 instance=ExtResource("4_qb2l5")]
+transform = Transform3D(2.01, 0, 0, 0, 2.01, 0, 0, 0, 2.01, -126.26774, 0.9049655, -42.66101)
+
+[node name="CherryBlossom_29" parent="." unique_id=1366202998 instance=ExtResource("6_sdfy2")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -152.71577, 0.92132354, -65.711685)
+
+[node name="CherryBlossom_30" parent="." unique_id=922064698 instance=ExtResource("6_sdfy2")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 65.68918, 0.92132366, -78.63005)
+
+[node name="CherryBlossom_31" parent="." unique_id=2085258065 instance=ExtResource("6_sdfy2")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -147.14449, 0.92132366, -10.640396)
+
+[node name="Flower_2_Group67" parent="." unique_id=292454410 instance=ExtResource("3_gc0xh")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -129.52994, 0.55138093, 12.919174)
+
+[node name="Plant_55" parent="." unique_id=1883275494 instance=ExtResource("15_wr2o1")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 152.79167, 0.6748219, 138.09082)
+
+[node name="Plant_22" parent="." unique_id=1471399866 instance=ExtResource("15_wr2o1")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -100.644455, 0.674822, 31.80484)
 
 [editable path="Flower_3_Group"]
 [editable path="Flower_3_Group5"]
