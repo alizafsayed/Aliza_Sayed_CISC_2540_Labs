@@ -63,6 +63,9 @@ size = Vector3(1, 300, 300)
 [sub_resource type="BoxShape3D" id="BoxShape3D_ufdyi"]
 size = Vector3(1, 300, 300)
 
+[sub_resource type="BoxShape3D" id="BoxShape3D_s2bjb"]
+size = Vector3(1, 300, 300)
+
 [sub_resource type="Resource" id="Resource_8k40q"]
 script = ExtResource("8_kqwv1")
 npc_name = "Sprout"
@@ -104,6 +107,10 @@ shape = SubResource("BoxShape3D_to1ol")
 [node name="WallWest" type="CollisionShape3D" parent="Ground" unique_id=443143607]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -150.5, 140, 0)
 shape = SubResource("BoxShape3D_ufdyi")
+
+[node name="Ceiling" type="CollisionShape3D" parent="Ground" unique_id=1072239426]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 0, 290, 0)
+shape = SubResource("BoxShape3D_s2bjb")
 
 [node name="Fairy" parent="." unique_id=154773000 instance=ExtResource("1_m30i6")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
