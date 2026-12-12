@@ -11,9 +11,13 @@ config_version=5
 [application]
 
 config/name="3d game"
-run/main_scene="uid://d2chlnaxewen0"
+run/main_scene="uid://blpbxotdbmo60"
 config/features=PackedStringArray("4.7", "Forward Plus")
 config/icon="res://icon.svg"
+
+[autoload]
+
+MusicPlayer="*uid://dy221yq52nu7r"
 
 [display]
 

@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://dy221yq52nu7r"]
+
+[ext_resource type="AudioStream" uid="uid://cqqyqu88m37l0" path="res://fairyFolkMusic.mp3" id="1_fvyft"]
+
+[node name="MusicPlayer" type="AudioStreamPlayer" unique_id=1530602413]
+stream = ExtResource("1_fvyft")
+volume_db = -18.044
+autoplay = true
