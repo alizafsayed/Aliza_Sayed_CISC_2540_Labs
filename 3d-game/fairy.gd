@@ -16,6 +16,7 @@ const ANIM_FLY := "_01a1e1a1_adbf_7226_a4b5_5e7b38c65407"
 
 @onready var fairy_model: Node3D = $fairyAnimations
 @onready var anim_player: AnimationPlayer = $fairyAnimations/AnimationPlayer
+@onready var collect_sound: AudioStreamPlayer = $CollectSound
 
 var is_flying := false
 var gravity: float = ProjectSettings.get_setting("physics/3d/default_gravity")
@@ -95,6 +96,7 @@ var inventory: Array[String] = []
 
 func add_item(item_name: String) -> void:
 	inventory.append(item_name)
+	collect_sound.play()
 	print("Picked up: ", item_name, " (Total: ", get_item_count(item_name), ")")
 
 func has_item(item_name: String) -> bool:
