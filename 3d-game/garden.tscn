@@ -17,6 +17,7 @@
 [ext_resource type="Script" uid="uid://c7t6u5p2xghn0" path="res://dialogue_data.gd" id="8_kqwv1"]
 [ext_resource type="PackedScene" uid="uid://cnkfsixslosd4" path="res://Stylized Nature MegaKit[Pro]/FBX (Unity)/Flower_1_Group.fbx" id="8_yajlf"]
 [ext_resource type="PackedScene" uid="uid://cmllyqblxrcgu" path="res://Stylized Nature MegaKit[Pro]/FBX (Unity)/Flower_4_Group.fbx" id="9_j2q2a"]
+[ext_resource type="PackedScene" uid="uid://bh4mblv6hd6kv" path="res://baby_groot.tscn" id="9_kml3e"]
 [ext_resource type="PackedScene" uid="uid://wovplf4c3mwt" path="res://blue_toadstool.tscn" id="10_kqwv1"]
 [ext_resource type="PackedScene" uid="uid://dwmy4td6c8jux" path="res://Stylized Nature MegaKit[Pro]/FBX (Unity)/Mushroom_RedCap.fbx" id="10_rje30"]
 [ext_resource type="PackedScene" uid="uid://d3tsrprs1xi3p" path="res://Stylized Nature MegaKit[Pro]/FBX (Unity)/Birch_5.fbx" id="11_mnshv"]
@@ -169,6 +170,18 @@ dialogue_ui_path = NodePath("../DialogueUI")
 
 [node name="InteractPrompt" type="Label3D" parent="Sprout" unique_id=1986983305]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.07, 0)
+billboard = 1
+text = "Press E to Talk"
+font = ExtResource("5_tjqnd")
+font_size = 54
+outline_size = 15
+
+[node name="Baby Groot" parent="." unique_id=1459771737 instance=ExtResource("9_kml3e")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 60.650387, 0.49695444, -24.318632)
+dialogue_ui_path = NodePath("../DialogueUI")
+
+[node name="InteractPrompt" type="Label3D" parent="Baby Groot" unique_id=1288988015]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.27, 0)
 billboard = 1
 text = "Press E to Talk"
 font = ExtResource("5_tjqnd")

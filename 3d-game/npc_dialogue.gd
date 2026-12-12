@@ -3,6 +3,9 @@ extends CharacterBody3D
 @export var dialogue_data: DialogueData
 @export var dialogue_ui_path: NodePath
 
+const EMBER_FLOWER_ID := "Ember Flower"
+const BLUE_TOADSTOOL_ID := "Blue Toadstool"
+
 var player_in_range: bool = false
 var quest_started: bool = false
 var task_completed: bool = false
@@ -50,6 +53,34 @@ func _check_quest_and_talk(ui: CanvasLayer) -> void:
 		ui.start_dialogue(dialogue_data.npc_name, dialogue_data.quest_lines)
 		return
 
+	# --- BABY GROOT: 3 Ember Flowers AND 3 Blue Toadstools ---
+	if dialogue_data.npc_name == "Baby Groot":
+		var flowers: int = 0
+		var toadstools: int = 0
+		if player_ref != null and player_ref.has_method("get_item_count"):
+			flowers = player_ref.get_item_count(EMBER_FLOWER_ID)
+			toadstools = player_ref.get_item_count(BLUE_TOADSTOOL_ID)
+
+		if not task_completed and flowers >= 3 and toadstools >= 3:
+			task_completed = true
+			if player_ref.has_method("remove_item"):
+				player_ref.remove_item(EMBER_FLOWER_ID, 3)
+				player_ref.remove_item(BLUE_TOADSTOOL_ID, 3)
+
+		if task_completed:
+			ui.start_dialogue(dialogue_data.npc_name, dialogue_data.completed_lines)
+		elif flowers > 0 or toadstools > 0:
+			var f_left: int = max(0, 3 - flowers)
+			var t_left: int = max(0, 3 - toadstools)
+			var progress_lines: Array[String] = [
+				"I am Groot! (Oh, you don't have all of them yet!)"
+			]
+			ui.start_dialogue(dialogue_data.npc_name, progress_lines)
+		else:
+			ui.start_dialogue(dialogue_data.npc_name, dialogue_data.quest_lines)
+		return
+
+	# --- EXISTING SINGLE-ITEM LOGIC (Sprout, Mochi, etc.) ---
 	var amount_needed: int = dialogue_data.required_amount
 	var current_count: int = 0
 
@@ -75,10 +106,3 @@ func _check_quest_and_talk(ui: CanvasLayer) -> void:
 		ui.start_dialogue(dialogue_data.npc_name, progress_lines)
 	else:
 		ui.start_dialogue(dialogue_data.npc_name, dialogue_data.quest_lines)
-
-func _on_talk_zone_body_entered(body: Node3D) -> void:
-	pass # Replace with function body.
-
-
-func _on_talk_zone_body_exited(body: Node3D) -> void:
-	pass # Replace with function body.

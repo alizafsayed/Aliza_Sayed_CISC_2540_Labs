@@ -1,13 +1,91 @@
 [gd_scene format=3 uid="uid://bh4mblv6hd6kv"]
 
+[ext_resource type="Script" uid="uid://b48i7yk8d434x" path="res://npc_dialogue.gd" id="1_c7lhw"]
 [ext_resource type="PackedScene" uid="uid://nlvjrqrm5k77" path="res://Groot and Sprout Pack/Forest_Spirits_Pack_v1.0/Models/GLB/Meshy_AI_Meshy_AI_Baby_Groot_biped_Animation_Idle_20261211_animate.glb" id="1_npodw"]
+[ext_resource type="Script" uid="uid://c7t6u5p2xghn0" path="res://dialogue_data.gd" id="2_2eii0"]
+
+[sub_resource type="Resource" id="Resource_tjcv3"]
+script = ExtResource("2_2eii0")
+npc_name = "Baby Groot"
+required_item = ""
+required_amount = 0
+quest_lines = Array[String](["I am Groot! (Hello, so good to see you!)", "I am Groot. (My bark's been feeling brittle lately.)", "I am Groot? (Could you get me three red ember flowers and three blue toadstools?", "I am Groot! (I can use them to make an ointment that will strengthen my bark!)"])
+completed_lines = Array[String](["I AM GROOT! You found everything I need, thank you so much!"])
+metadata/_custom_type_script = "uid://c7t6u5p2xghn0"
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_tjcv3"]
 
+[sub_resource type="SphereShape3D" id="SphereShape3D_pmamv"]
+radius = 2.0
+
 [node name="Baby Groot" type="CharacterBody3D" unique_id=1459771737]
+script = ExtResource("1_c7lhw")
+dialogue_data = SubResource("Resource_tjcv3")
 
 [node name="Groot Body" parent="." unique_id=794084537 instance=ExtResource("1_npodw")]
+
+[node name="Skeleton3D" parent="Groot Body/SmartRigArmature" parent_id_path=PackedInt32Array(794084537, 1249164915) index="0" unique_id=308138373]
+bones/0/position = Vector3(-0.0036829882, 0.42196545, 0.027242828)
+bones/0/rotation = Quaternion(-0.07410853, -0.0004502197, -0.009747905, 0.9972025)
+bones/1/rotation = Quaternion(0.06509096, -0.0011818088, 0.00049360684, 0.99787855)
+bones/2/rotation = Quaternion(-0.06512645, -0.021645395, -0.0007032208, 0.997642)
+bones/3/rotation = Quaternion(-5.0004173e-10, 7.1140535e-06, -1.733534e-12, 1)
+bones/4/rotation = Quaternion(0.09840263, -0.02165943, -2.929589e-05, 0.99491096)
+bones/5/rotation = Quaternion(0.021516932, 0.006497441, -0.0131136, 0.9996614)
+bones/6/rotation = Quaternion(-0.5617781, -0.4420528, 0.46177518, -0.525127)
+bones/7/rotation = Quaternion(0.5861194, 0.12955792, -0.04222033, 0.7986841)
+bones/8/rotation = Quaternion(-0.005108758, -0.027022434, 0.10937477, 0.99362004)
+bones/9/rotation = Quaternion(0.021520028, 0.03840763, -0.15023464, 0.9876697)
+bones/10/rotation = Quaternion(-0.10826824, 0.93501765, 0.2747216, 0.19633631)
+bones/11/rotation = Quaternion(-0.2345569, -0.1661784, 0.23964322, 0.92732894)
+bones/12/rotation = Quaternion(-0.08052797, -0.018236006, 0.105128296, 0.9910252)
+bones/13/rotation = Quaternion(-0.13339558, 0.91834474, 0.34741658, 0.13472329)
+bones/14/rotation = Quaternion(-0.24399188, -0.005629404, 0.12164551, 0.9621013)
+bones/15/rotation = Quaternion(-0.14533032, -0.018181862, 0.058813825, 0.98746616)
+bones/16/rotation = Quaternion(-0.19630803, 0.975655, 0.0883331, 0.041925494)
+bones/17/rotation = Quaternion(-0.30065313, -0.18250826, 0.14097345, 0.9254323)
+bones/18/rotation = Quaternion(-0.056761302, -0.001973406, 0.041833825, 0.997509)
+bones/19/rotation = Quaternion(-0.10918274, 0.77009267, 0.29573327, 0.55459744)
+bones/20/rotation = Quaternion(0.0057483986, 0.14717014, 0.024766874, 0.9887844)
+bones/21/rotation = Quaternion(-0.00035253837, 0.0028255875, -0.03273458, 0.99946004)
+bones/22/rotation = Quaternion(0.57137746, -0.4301341, 0.4224727, 0.55680275)
+bones/23/rotation = Quaternion(0.60801274, -0.1252038, 0.03509867, 0.78320676)
+bones/24/rotation = Quaternion(-0.00509842, 0.027003486, -0.10911962, 0.9936487)
+bones/25/rotation = Quaternion(0.022165304, -0.038382176, 0.15281375, 0.98726064)
+bones/26/rotation = Quaternion(0.1100106, 0.9349889, 0.2744421, -0.19589508)
+bones/27/rotation = Quaternion(-0.25331584, 0.08990633, -0.21970935, 0.9378037)
+bones/28/rotation = Quaternion(-0.096555844, 0.018233463, -0.09062908, 0.99102527)
+bones/29/rotation = Quaternion(0.13496871, 0.918288, 0.34708053, -0.13440928)
+bones/30/rotation = Quaternion(-0.24393222, 0.0056332233, -0.12179809, 0.962097)
+bones/31/rotation = Quaternion(-0.14529034, 0.018186877, -0.05890816, 0.98746634)
+bones/32/rotation = Quaternion(0.19801319, 0.97536916, 0.08775862, -0.04176616)
+bones/33/rotation = Quaternion(-0.3006431, 0.18251717, -0.14101467, 0.9254275)
+bones/34/rotation = Quaternion(-0.056757644, 0.0019720749, -0.041848492, 0.9975086)
+bones/35/rotation = Quaternion(0.11248091, 0.77302486, 0.29557025, -0.54992634)
+bones/36/rotation = Quaternion(0.0054816143, -0.14716935, -0.024828136, 0.9887845)
+bones/37/rotation = Quaternion(-7.5021862e-06, -0.00282528, 0.032729764, 0.99946034)
+bones/38/position = Vector3(0.11875108, -0.037740406, 0.0028108552)
+bones/38/rotation = Quaternion(0.10587365, -0.03830678, 0.99321836, -0.028992917)
+bones/39/rotation = Quaternion(-0.2110613, 0.00086767715, 0.00037842392, 0.9774725)
+bones/40/rotation = Quaternion(0.33932054, -0.39749917, 0.27002898, 0.8086658)
+bones/41/rotation = Quaternion(0.0052475324, -0.30510384, -0.010874829, 0.95224255)
+bones/42/position = Vector3(-0.118751116, -0.037740212, 0.0028115227)
+bones/42/rotation = Quaternion(-0.18969968, -0.049948372, 0.97899675, 0.055539988)
+bones/43/rotation = Quaternion(-0.13597833, -0.00224582, -0.00028157516, 0.9907093)
+bones/44/rotation = Quaternion(0.23828536, 0.4336221, -0.2617556, 0.82865924)
+bones/45/rotation = Quaternion(0.002434004, 0.31223857, 0.007637688, 0.94997)
+
+[node name="AnimationPlayer" parent="Groot Body" index="1" unique_id=2068289789]
+autoplay = &"Idle_3"
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=23164738]
 transform = Transform3D(1.17, 0, 0, 0, 1.17, 0, 0, 0, 1.17, 0.018918514, 0.9093641, 0)
 shape = SubResource("CapsuleShape3D_tjcv3")
+
+[node name="TalkZone" type="Area3D" parent="." unique_id=1024670539]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="TalkZone" unique_id=474891034]
+transform = Transform3D(0.675, 0, 0, 0, 0.675, 0, 0, 0, 0.675, -0.017633647, 0.81645954, 0)
+shape = SubResource("SphereShape3D_pmamv")
+
+[editable path="Groot Body"]
