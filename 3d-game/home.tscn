@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://blpbxotdbmo60"]
 
+[ext_resource type="Script" uid="uid://nfdygxdr3a3" path="res://home.gd" id="1_o1ld7"]
 [ext_resource type="Texture2D" uid="uid://nfbjbqnnlaw3" path="res://garden_background.png" id="1_tt30a"]
 [ext_resource type="FontFile" uid="uid://bt62mjfpgqcou" path="res://enchanted font.otf" id="2_1ey7h"]
 
@@ -10,6 +11,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_o1ld7")
 
 [node name="background" type="TextureRect" parent="." unique_id=1620096363]
 layout_mode = 1
@@ -69,3 +71,6 @@ theme_override_constants/h_separation = 0
 theme_override_fonts/font = ExtResource("2_1ey7h")
 theme_override_font_sizes/font_size = 150
 text = "Tutorial"
+
+[connection signal="pressed" from="Title/HBoxContainer/PlayButton" to="." method="_on_play_button_pressed"]
+[connection signal="pressed" from="Title/HBoxContainer/TutorialButton" to="." method="_on_tutorial_button_pressed"]
