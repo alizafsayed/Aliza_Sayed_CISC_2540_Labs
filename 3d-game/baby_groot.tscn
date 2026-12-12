@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://bh4mblv6hd6kv"]
+
+[ext_resource type="PackedScene" uid="uid://nlvjrqrm5k77" path="res://Groot and Sprout Pack/Forest_Spirits_Pack_v1.0/Models/GLB/Meshy_AI_Meshy_AI_Baby_Groot_biped_Animation_Idle_20261211_animate.glb" id="1_npodw"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_tjcv3"]
+
+[node name="Baby Groot" type="CharacterBody3D" unique_id=1459771737]
+
+[node name="Groot Body" parent="." unique_id=794084537 instance=ExtResource("1_npodw")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=23164738]
+transform = Transform3D(1.17, 0, 0, 0, 1.17, 0, 0, 0, 1.17, 0.018918514, 0.9093641, 0)
+shape = SubResource("CapsuleShape3D_tjcv3")
