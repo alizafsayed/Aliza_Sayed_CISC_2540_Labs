@@ -112,6 +112,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
 transform = Transform3D(0.8834206, 0, 0.46858102, 0, 1, 0, -0.46858102, 0, 0.8834206, -5.1627626, 0.5170263, -2.243064)
 dialogue_data = ExtResource("3_x23w0")
 dialogue_ui_path = NodePath("../DialogueUI")
+ending_ui_path = NodePath("../Ending UI")
 
 [node name="InteractPrompt" type="Label3D" parent="Mochi" unique_id=1206645917]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
@@ -168,6 +169,7 @@ text = "Press E to continue"
 transform = Transform3D(0.7449288, 0, 0.66714394, 0, 1, 0, -0.66714394, 0, 0.7449288, -44.882706, 0.57082427, -8.382412)
 dialogue_data = SubResource("Resource_8k40q")
 dialogue_ui_path = NodePath("../DialogueUI")
+ending_ui_path = NodePath("../Ending UI")
 
 [node name="InteractPrompt" type="Label3D" parent="Sprout" unique_id=1986983305]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.07, 0)
@@ -178,8 +180,9 @@ font_size = 54
 outline_size = 15
 
 [node name="Baby Groot" parent="." unique_id=1459771737 instance=ExtResource("9_kml3e")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 60.650387, 0.49695444, -24.318632)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 49.566483, 0.49695444, 14.80237)
 dialogue_ui_path = NodePath("../DialogueUI")
+ending_ui_path = NodePath("../Ending UI")
 
 [node name="InteractPrompt" type="Label3D" parent="Baby Groot" unique_id=1288988015]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.27, 0)
@@ -1570,7 +1573,7 @@ transform = Transform3D(2.01, 0, 0, 0, 2.01, 0, 0, 0, 2.01, -95.6355, 0.9049655,
 transform = Transform3D(2.01, 0, 0, 0, 2.01, 0, 0, 0, 2.01, -126.26774, 0.9049655, -42.66101)
 
 [node name="CherryBlossom_29" parent="." unique_id=1366202998 instance=ExtResource("6_sdfy2")]
-transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -152.71577, 0.92132354, -65.711685)
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -140.76315, 0.92132354, -71.08269)
 
 [node name="CherryBlossom_30" parent="." unique_id=922064698 instance=ExtResource("6_sdfy2")]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 65.68918, 0.92132366, -78.63005)

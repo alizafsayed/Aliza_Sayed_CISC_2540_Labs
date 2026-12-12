@@ -2,25 +2,39 @@ extends CharacterBody3D
 
 @export var dialogue_data: DialogueData
 @export var dialogue_ui_path: NodePath
+@export var ending_ui_path: NodePath
 
 const EMBER_FLOWER_ID := "Ember Flower"
 const BLUE_TOADSTOOL_ID := "Blue Toadstool"
+const TOTAL_NPCS := 3
+
+static var completed_npcs: Dictionary = {}
 
 var player_in_range: bool = false
 var quest_started: bool = false
 var task_completed: bool = false
+var waiting_for_ending: bool = false
 var player_ref: Node = null
 
 @onready var talk_zone: Area3D = $TalkZone
 @onready var interact_prompt: Label3D = get_node_or_null("InteractPrompt")
 
 func _ready() -> void:
+	completed_npcs.clear()
 	talk_zone.body_entered.connect(_on_body_entered)
 	talk_zone.body_exited.connect(_on_body_exited)
 	if interact_prompt != null:
 		interact_prompt.hide()
 
 func _process(_delta: float) -> void:
+	if waiting_for_ending:
+		var ui := get_node_or_null(dialogue_ui_path)
+		if ui != null and not ui.is_open:
+			waiting_for_ending = false
+			var ending_ui := get_node_or_null(ending_ui_path)
+			if ending_ui != null and ending_ui.has_method("show_ending"):
+				ending_ui.show_ending()
+
 	if interact_prompt == null:
 		return
 	var ui := get_node_or_null(dialogue_ui_path)
@@ -47,6 +61,11 @@ func _unhandled_input(event: InputEvent) -> void:
 		get_viewport().set_input_as_handled()
 		_check_quest_and_talk(ui)
 
+func _mark_npc_completed() -> void:
+	completed_npcs[dialogue_data.npc_name] = true
+	if completed_npcs.size() >= TOTAL_NPCS:
+		waiting_for_ending = true
+
 func _check_quest_and_talk(ui: CanvasLayer) -> void:
 	if not quest_started:
 		quest_started = true
@@ -66,6 +85,7 @@ func _check_quest_and_talk(ui: CanvasLayer) -> void:
 			if player_ref.has_method("remove_item"):
 				player_ref.remove_item(EMBER_FLOWER_ID, 3)
 				player_ref.remove_item(BLUE_TOADSTOOL_ID, 3)
+			_mark_npc_completed()
 
 		if task_completed:
 			ui.start_dialogue(dialogue_data.npc_name, dialogue_data.completed_lines)
@@ -73,7 +93,7 @@ func _check_quest_and_talk(ui: CanvasLayer) -> void:
 			var f_left: int = max(0, 3 - flowers)
 			var t_left: int = max(0, 3 - toadstools)
 			var progress_lines: Array[String] = [
-				"I am Groot! (Oh, you don't have all of them yet!)"
+				"I am Groot! (Oh, you need %d more ember flowers and %d more blue toadstools!)" % [f_left, t_left]
 			]
 			ui.start_dialogue(dialogue_data.npc_name, progress_lines)
 		else:
@@ -91,6 +111,7 @@ func _check_quest_and_talk(ui: CanvasLayer) -> void:
 		task_completed = true
 		if player_ref.has_method("remove_item"):
 			player_ref.remove_item(dialogue_data.required_item, amount_needed)
+		_mark_npc_completed()
 
 	if task_completed:
 		ui.start_dialogue(dialogue_data.npc_name, dialogue_data.completed_lines)
